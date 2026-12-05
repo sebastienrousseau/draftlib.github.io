@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/sebastienrousseau/draftlib.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/draftlib.github.io/ci.yml?style=for-the-badge&logo=github" alt="Build" /></a>
   <a href="https://github.com/sebastienrousseau/draftlib.github.io/releases"><img src="https://img.shields.io/github/v/release/sebastienrousseau/draftlib.github.io?style=for-the-badge&color=fc8d62&logo=git" alt="Release" /></a>
-  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.56-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
+  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.77-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/draftlib.github.io"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/draftlib.github.io?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" /></a>
 </p>
 
@@ -50,10 +50,11 @@
 
 ### Prerequisites
 
-Ensure you have `ssg` installed via Cargo:
+The site is built with the `ssg` version pinned in `mise.toml`
+(CI fails if it is not the latest release):
 
 ```bash
-cargo install ssg
+mise install
 ```
 
 ### Local Build & Development
@@ -64,12 +65,15 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/draftlib.github.io.git
 cd draftlib.github.io
 
-# Compile with Static Site Generator (SSG)
-ssg build --content _posts --template _layouts --output docs
-
-# Or serve locally using Makefile
-make serve
+# Build into docs/ (ssg, then the post-build steps)
+make build
 ```
+
+### Deployment
+
+`docs/` is committed. `.github/workflows/deploy-cloudflare.yml` deploys it
+to Cloudflare Workers static assets (`wrangler.jsonc`): a workers.dev
+preview from `feat/**` branches, and draftlib.com from `main`.
 
 ---
 

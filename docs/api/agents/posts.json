@@ -5,7 +5,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "About — draft",
-    "url": "http://127.0.0.1:8000/about/",
+    "url": "https://draftlib.com/about/",
     "wordCount": 69
   },
   {
@@ -14,7 +14,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Accessibility — draft",
-    "url": "http://127.0.0.1:8000/accessibility/",
+    "url": "https://draftlib.com/accessibility/",
     "wordCount": 168
   },
   {
@@ -23,7 +23,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Architecture — draft",
-    "url": "http://127.0.0.1:8000/architecture/",
+    "url": "https://draftlib.com/architecture/",
     "wordCount": 262
   },
   {
@@ -32,7 +32,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Benchmarks — draft",
-    "url": "http://127.0.0.1:8000/benchmarks/",
+    "url": "https://draftlib.com/benchmarks/",
     "wordCount": 397
   },
   {
@@ -41,7 +41,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Changelog — draft",
-    "url": "http://127.0.0.1:8000/changelog/",
+    "url": "https://draftlib.com/changelog/",
     "wordCount": 56
   },
   {
@@ -50,7 +50,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Comparisons — draft",
-    "url": "http://127.0.0.1:8000/comparisons/",
+    "url": "https://draftlib.com/comparisons/",
     "wordCount": 701
   },
   {
@@ -59,7 +59,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Provenance & compliance — draft",
-    "url": "http://127.0.0.1:8000/compliance/",
+    "url": "https://draftlib.com/compliance/",
     "wordCount": 552
   },
   {
@@ -68,7 +68,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Contact — draft",
-    "url": "http://127.0.0.1:8000/contact/",
+    "url": "https://draftlib.com/contact/",
     "wordCount": 22
   },
   {
@@ -77,7 +77,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Contributing — draft",
-    "url": "http://127.0.0.1:8000/contributing/",
+    "url": "https://draftlib.com/contributing/",
     "wordCount": 98
   },
   {
@@ -86,7 +86,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Documentation — draft",
-    "url": "http://127.0.0.1:8000/documentation/",
+    "url": "https://draftlib.com/documentation/",
     "wordCount": 2879
   },
   {
@@ -95,7 +95,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Examples — draft",
-    "url": "http://127.0.0.1:8000/examples/",
+    "url": "https://draftlib.com/examples/",
     "wordCount": 873
   },
   {
@@ -104,7 +104,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "FAQ — draft",
-    "url": "http://127.0.0.1:8000/faqs/",
+    "url": "https://draftlib.com/faqs/",
     "wordCount": 703
   },
   {
@@ -113,7 +113,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Features — draft",
-    "url": "http://127.0.0.1:8000/features/",
+    "url": "https://draftlib.com/features/",
     "wordCount": 552
   },
   {
@@ -122,7 +122,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Getting started — draft",
-    "url": "http://127.0.0.1:8000/getting-started/",
+    "url": "https://draftlib.com/getting-started/",
     "wordCount": 187
   },
   {
@@ -131,7 +131,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "How grounding works — draft",
-    "url": "http://127.0.0.1:8000/grounding/",
+    "url": "https://draftlib.com/grounding/",
     "wordCount": 960
   },
   {
@@ -140,7 +140,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "draft — From paper to post. Grounded.",
-    "url": "http://127.0.0.1:8000/index.html",
+    "url": "https://draftlib.com/index.html",
     "wordCount": 166
   },
   {
@@ -149,7 +149,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Go packages — draft",
-    "url": "http://127.0.0.1:8000/library/",
+    "url": "https://draftlib.com/library/",
     "wordCount": 301
   },
   {
@@ -158,8 +158,8 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Made with SSG — draft",
-    "url": "http://127.0.0.1:8000/made-with-ssg/",
-    "wordCount": 51
+    "url": "https://draftlib.com/made-with-ssg/",
+    "wordCount": 53
   },
   {
     "date": "2026-09-01",
@@ -167,7 +167,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Offline — draft",
-    "url": "http://127.0.0.1:8000/offline/",
+    "url": "https://draftlib.com/offline/",
     "wordCount": 28
   },
   {
@@ -176,7 +176,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Privacy — draft",
-    "url": "http://127.0.0.1:8000/privacy/",
+    "url": "https://draftlib.com/privacy/",
     "wordCount": 224
   },
   {
@@ -185,7 +185,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Roadmap — draft",
-    "url": "http://127.0.0.1:8000/roadmap/",
+    "url": "https://draftlib.com/roadmap/",
     "wordCount": 377
   },
   {
@@ -194,7 +194,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Security — draft",
-    "url": "http://127.0.0.1:8000/security/",
+    "url": "https://draftlib.com/security/",
     "wordCount": 526
   },
   {
@@ -203,7 +203,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Terms — draft",
-    "url": "http://127.0.0.1:8000/terms/",
+    "url": "https://draftlib.com/terms/",
     "wordCount": 43
   },
   {
@@ -212,7 +212,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Thank you — draft",
-    "url": "http://127.0.0.1:8000/thanks/",
+    "url": "https://draftlib.com/thanks/",
     "wordCount": 26
   }
 ]

@@ -1,70 +1,15 @@
-<!DOCTYPE html>
-<!-- `no-js` is removed by theme-init.js. Until then, and forever if
+<!DOCTYPE html> <!-- `no-js` is removed by theme-init.js. Until then, and forever if
      scripting is unavailable, the stylesheet uses it to keep every
-     JavaScript-dependent affordance in a usable state. -->
-<html lang="en-GB" class="no-js">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-
-    <title>Documentation — draft</title>
-
-    <!-- Strict same-origin policy. 'wasm-unsafe-eval' is what lets
+     JavaScript-dependent affordance in a usable state. --> <html lang="en-GB" class="no-js"> <head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" /> <title>Documentation — draft</title> <!-- Strict same-origin policy. 'wasm-unsafe-eval' is what lets
          WebAssembly.instantiateStreaming run the playground bundle. It permits
          WASM compilation only; it does not re-enable eval() for JavaScript,
          which is why it exists as a separate keyword. Without it the engine
          fails to load with a CompileError and the playground silently becomes
-         a static shell. There is no form endpoint: the site posts nothing. -->
-    <meta
+         a static shell. There is no form endpoint: the site posts nothing. --> <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self';
-               base-uri 'none';
-               object-src 'none';
-               script-src 'self';
-               style-src 'self';
-               img-src 'self' data: https://cloudcdn.pro;
-               font-src 'self';
-               connect-src 'self';
-               manifest-src 'self';
-               form-action 'none'"
-    />
-
-    <meta name="author" content="Sebastien Rousseau">
-<meta name="description" content="Install draft, run your first paper-to-post in a minute, understand the four-phase run, and read the full command-line reference — with real terminal output at every step.">
-    
-    
-    
-    
-
-    <!-- Absolute URLs: Open Graph consumers do not resolve relative paths. -->
-    <meta property="og:image" content="https://draftlib.com/og/documentation.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Documentation — draft" />
-    <meta name="twitter:image" content="https://draftlib.com/og/documentation.png" />
-
-    
-    <link rel="alternate" hreflang="en-GB" href="https://draftlib.com/documentation/" />
-    <link rel="alternate" hreflang="x-default" href="https://draftlib.com/documentation/" />
-
-    <link rel="alternate" type="application/rss+xml" title="draft — RSS" href="/rss.xml" />
-    <link rel="alternate" type="application/atom+xml" title="draft — Atom" href="/atom.xml" />
-    <link rel="alternate" type="application/feed+json" title="draft — JSON Feed" href="/feed.json" />
-    <link rel="manifest" href="/manifest.json" />
-    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)" />
-
-    <!-- Native cross-document View Transitions. Browsers without support
-         ignore the hint and perform an ordinary navigation. -->
-    <meta name="view-transition" content="same-origin" />
-
-    <!-- Authored structured data; see README "Structured data". -->
-    <script type="application/ld+json">
+      content="default-src 'self';base-uri 'none';object-src 'none';script-src 'self';style-src 'self';img-src 'self' data: https://cloudcdn.pro;font-src 'self';connect-src 'self';manifest-src 'self';form-action 'none'"
+    /> <meta name="author" content="Sebastien Rousseau"> <meta name="description" content="Install draft, run your first paper-to-post in a minute, understand the four-phase run, and read the full command-line reference — with real terminal output at every step."> <!-- Absolute URLs: Open Graph consumers do not resolve relative paths. --> <meta property="og:image" content="https://draftlib.com/og/documentation.png" /> <meta property="og:image:width" content="1200" /> <meta property="og:image:height" content="630" /> <meta property="og:image:alt" content="Documentation — draft" /> <meta name="twitter:image" content="https://draftlib.com/og/documentation.png" />  <link rel="alternate" hreflang="en-GB" href="https://draftlib.com/documentation/" /> <link rel="alternate" hreflang="x-default" href="https://draftlib.com/documentation/" /> <link rel="alternate" type="application/rss+xml" title="draft — RSS" href="/rss.xml" /> <link rel="alternate" type="application/atom+xml" title="draft — Atom" href="/atom.xml" /> <link rel="alternate" type="application/feed+json" title="draft — JSON Feed" href="/feed.json" /> <link rel="manifest" href="/manifest.json" /> <link rel="icon" type="image/svg+xml" href="/logo.1443bcaa.svg" /> <link rel="icon" href="/favicon.ico" sizes="any" /> <link rel="apple-touch-icon" href="/apple-touch-icon.6159c999.png" /> <meta name="color-scheme" content="light dark" /> <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" /> <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)" /> <!-- Native cross-document View Transitions. Browsers without support
+         ignore the hint and perform an ordinary navigation. --> <meta name="view-transition" content="same-origin" /> <!-- Authored structured data; see README "Structured data". --> <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
@@ -113,39 +58,26 @@
           }
         ]
       }
-    </script>
-
-    <!-- One stylesheet, built from styles.css then brand.css in that order —
+    </script> <!-- One stylesheet, built from styles.css then brand.css in that order —
          brand.css overrides the design system and is unlayered, so it has to
          follow it. Concatenated because both were render-blocking and the page
          waited for the slower of two requests; minified because the sources are
          half comments, which are worth their bytes in the repository and
-         nothing at all on the critical path. -->
-    <link rel="stylesheet" href="/site.css" />
-    <!-- Only the playground needs the app styles. Loading them on every page
-         would be a page-weight regression for the pages that never use them. -->
-    <!-- Fetched early so it is already in cache when the parser reaches its
+         nothing at all on the critical path. --> <link rel="stylesheet" href="/site.css" /> <!-- Only the playground needs the app styles. Loading them on every page
+         would be a page-weight regression for the pages that never use them. --> <!-- Fetched early so it is already in cache when the parser reaches its
          tag at the end of the body. Without this the browser paints the plain
          transcripts, waits a round trip for the script, and then replaces them
          with taller terminals -- a layout shift that only appears over a real
-         network, which is why it did not show up locally. -->
-    <!-- The banner is the largest thing on the page and therefore what Largest
+         network, which is why it did not show up locally. --> <!-- The banner is the largest thing on the page and therefore what Largest
          Contentful Paint measures. Left to be discovered when the parser reaches
          the image element, it starts only after the stylesheets, and the whole
          page waits on it. Preloading with the same srcset and sizes lets it begin with the
-         first bytes of the document and still pick the right candidate. -->
-    
-    <link rel="preload" as="image"
+         first bytes of the document and still pick the right candidate. --> <link rel="preload" as="image"
           href="https://cloudcdn.pro/stocks/images/research-paper-1200.webp"
           imagesrcset="https://cloudcdn.pro/stocks/images/research-paper-640.webp 640w,
                        https://cloudcdn.pro/stocks/images/research-paper-1200.webp 1200w"
           imagesizes="100vw"
-          fetchpriority="high" />
-    
-    <script src="/theme-init.js"></script>
-  <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<link rel="stylesheet" href="/highlight.css">
-<meta property="og:title" content="Documentation — draft">
+          fetchpriority="high" /> <script src="/theme-init.6e337882.js" integrity="sha384-6BiTg7An7lCF6/gXP3wEYKbA+kpEcBUzq3CQIrq0dq0RpUhM09+XTuViJCc23wHX" crossorigin="anonymous"></script> <link rel="stylesheet" href="/highlight.18a792ed.css" integrity="sha384-1LR7z6Wjfy2pHsjPHZ9xhMSXtkIu3+GLB5LdMBwPMJ1RI12Eq7GbqYvF8r5u+fXL" crossorigin="anonymous"> <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1"> <meta property="og:title" content="Documentation — draft">
 <meta property="og:description" content="Docs Documentation Install draft, run your first paper in a minute, and read the full command-line reference — with real terminal output at every step. draft">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://draftlib.com/documentation/">
@@ -153,750 +85,66 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Documentation — draft">
 <meta name="twitter:description" content="Docs Documentation Install draft, run your first paper in a minute, and read the full command-line reference — with real terminal output at every step. draft">
-<link rel="canonical" href="https://draftlib.com/documentation/"><link rel="sbom" type="application/vnd.cyclonedx+json" href="/sbom.cdx.json">
-</head>
-
-  <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
-
-    <header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="/">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-text">draft</span>
-    </a>
-
-    <nav class="site-nav" aria-label="Primary">
-      <!-- Always present; CSS hides it above 48rem. -->
-      <button
+<link rel="canonical" href="https://draftlib.com/documentation/"><link rel="stylesheet" href="/_csp/43c1a17b3aee048a.css" integrity="sha384-Bb1gtO3MG1MT5PGeYbbueG8v5BQt7qbsjdUiZ6bClotB6m6Q4ECA48/aMb5tBTdp" crossorigin="anonymous"><link rel="sbom" type="application/vnd.cyclonedx+json" href="/sbom.cdx.json">
+</head> <body> <a class="skip-link" href="#main">Skip to main content</a> <header class="site-header"> <div class="container header-inner"> <a class="brand" href="/"> <span class="brand-mark" aria-hidden="true"></span> <span class="brand-text">draft</span> </a> <nav class="site-nav" aria-label="Primary"> <!-- Always present; CSS hides it above 48rem. --> <button
         class="nav-toggle"
         id="navToggle"
         type="button"
         aria-expanded="false"
         aria-controls="navMenu"
-      >
-        <span class="visually-hidden">Menu</span>
-        <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-        <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <line x1="5" y1="5" x2="19" y2="19" />
-          <line x1="19" y1="5" x2="5" y2="19" />
-        </svg>
-      </button>
-
-      <!-- Five categories and one action, not a list of pages.
+      > <span class="visually-hidden">Menu</span> <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"> <line x1="3" y1="6" x2="21" y2="6" /> <line x1="3" y1="12" x2="21" y2="12" /> <line x1="3" y1="18" x2="21" y2="18" /> </svg> <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"> <line x1="5" y1="5" x2="19" y2="19" /> <line x1="19" y1="5" x2="5" y2="19" /> </svg> </button> <!-- Five categories and one action, not a list of pages.
 
            What it does, the crates it ships as, how to use it, what has
            changed, who is behind it. Each carries the pages beneath it, so
            the bar does not grow by one every time a page is written. The one
            action worth pulling out sits beside them as a button, because
-           trying the parser in the browser is what most people came to do. -->
-      <ul class="nav-menu" id="navMenu">
-        <li>
-          <a class="nav-link" href="/grounding/" >Grounding</a>
-        </li>
-        <li>
-          <a class="nav-link" href="/features/" >Features</a>
-        </li>
-        <li>
-          <a class="nav-link" href="/library/" >Go API</a>
-        </li>
-        <li>
-          <a class="nav-link" href="/documentation/" >Docs</a>
-        </li>
-        <li>
-          <a class="nav-link" href="/about/" >About</a>
-        </li>
-        <li>
-          <a class="nav-link nav-cta" href="https://github.com/sebastienrousseau/draft" rel="noopener noreferrer">GitHub</a>
-        </li>
-      </ul>
-
-      <!-- Icon swapped by CSS on [data-theme]; no scripted relabelling. -->
-      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">
-        <span class="visually-hidden">Dark theme</span>
-        <svg class="icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <circle cx="12" cy="12" r="4" />
-          <line x1="12" y1="2" x2="12" y2="5" />
-          <line x1="12" y1="19" x2="12" y2="22" />
-          <line x1="2" y1="12" x2="5" y2="12" />
-          <line x1="19" y1="12" x2="22" y2="12" />
-        </svg>
-        <svg class="icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
-        </svg>
-      </button>
-    </nav>
-  </div>
-</header>
-
-
-    <main id="main">
-      
-<!-- Every page opens with the same masthead, and a photograph behind it when
+           trying the parser in the browser is what most people came to do. --> <ul class="nav-menu" id="navMenu"> <li> <a class="nav-link" href="/grounding/" >Grounding</a> </li> <li> <a class="nav-link" href="/features/" >Features</a> </li> <li> <a class="nav-link" href="/library/" >Go API</a> </li> <li> <a class="nav-link" href="/documentation/" >Docs</a> </li> <li> <a class="nav-link" href="/about/" >About</a> </li> <li> <a class="nav-link nav-cta" href="https://github.com/sebastienrousseau/draft" rel="noopener noreferrer">GitHub</a> </li> </ul> <!-- Icon swapped by CSS on [data-theme]; no scripted relabelling. --> <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false"> <span class="visually-hidden">Dark theme</span> <svg class="icon-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"> <circle cx="12" cy="12" r="4" /> <line x1="12" y1="2" x2="12" y2="5" /> <line x1="12" y1="19" x2="12" y2="22" /> <line x1="2" y1="12" x2="5" y2="12" /> <line x1="19" y1="12" x2="22" y2="12" /> </svg> <svg class="icon-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"> <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /> </svg> </button> </nav> </div> </header> <main id="main"> <!-- Every page opens with the same masthead, and a photograph behind it when
      the page names one. Consistency is the point: a reference page and a
      briefing page should look like parts of the same publication, and the
      difference between them should be the content, not the furniture.
 
      The scrim does the work. Photographs vary in brightness and colour; the
      gradient does not, so the title has the same contrast whichever image sits
-     underneath, and it renders identically on the pages that have no image. -->
-<section class="page-banner" aria-labelledby="page-heading">
-  
-  <img class="page-banner-image"
+     underneath, and it renders identically on the pages that have no image. --> <section class="page-banner" aria-labelledby="page-heading"> <img class="page-banner-image"
        src="https://cloudcdn.pro/stocks/images/research-paper-1200.webp"
        srcset="https://cloudcdn.pro/stocks/images/research-paper-640.webp 640w,
                https://cloudcdn.pro/stocks/images/research-paper-1200.webp 1200w"
        sizes="100vw"
        width="1280" height="340"
        alt="A printed research paper on a desk"
-       fetchpriority="high" decoding="async" />
-  
-  <div class="page-banner-body">
-    <div class="container stack">
-      <p class="eyebrow">Docs</p>
-      <h1 id="page-heading">Documentation</h1>
-      <p class="lead">Install draft, run your first paper in a minute, and read the full command-line reference — with real terminal output at every step.</p>
-    </div>
-  </div>
-</section>
-
-<article class="section">
-  
-  <div class="container doc-layout">
-    <div class="prose stack doc-main">
-      <div lang="en"><p>draft is a command-line tool that turns a research PDF into a publication-ready
-Markdown article where every sentence is grounded in a quote-verified claim from
-the source. This page takes you from a clean machine to a checked, published
-article, then documents every flag, output and failure mode.</p>
-<p>New to the idea? Read <a href="/grounding/">how grounding works</a> first — it explains the
-gate that makes the output trustworthy. Ready to run it? Start below.</p>
-<h2 id="overview">Overview</h2>
-<p>A run moves a paper through four phases. Only two of them call a model; the rest
-are deterministic Go.</p>
-<ol>
-<li><strong>Read and section.</strong> The PDF is read to text and split into sections.</li>
-<li><strong>Extract and verify.</strong> Each section is mined for claims, and a claim
-survives only if its quote appears verbatim in the source and every number
-in it appears in that quote.</li>
-<li><strong>Write.</strong> The verified ledger — and nothing else — is arranged into an
-article in your house style.</li>
-<li><strong>Attribute and sign.</strong> Every sentence is mapped back to the claim behind it,
-and a C2PA manifest is written beside the article.</li>
-</ol>
-<div class="callout callout-note">
-<span class="callout-label">Before you start</span>
-draft never asks for an API key. Online, it drives an AI coding-agent CLI you
-are already logged into; offline, it uses a local model. Your PDF is read on
-your machine. See <a href="/compliance/">provenance &amp; compliance</a> for
-exactly what leaves it.
-</div>
-<h2 id="install">Install</h2>
-<p>Pick one. Homebrew is the shortest path on macOS; <code>go install</code> works anywhere
-with a Go toolchain.</p>
-<p><strong>Homebrew (macOS)</strong></p>
-<pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">brew</span></span><span class="meta function-call arguments shell"> install<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>cask</span> sebastienrousseau/tap/draft</span>
-</span></code></pre>
-<p><strong>Go toolchain (any platform)</strong></p>
-<pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">go</span></span><span class="meta function-call arguments shell"> install github.com/sebastienrousseau/draft/cmd/draft@latest</span>
-</span></code></pre>
-<p><strong>From source</strong></p>
-<pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">git</span></span><span class="meta function-call arguments shell"> clone https://github.com/sebastienrousseau/draft</span>
+       fetchpriority="high" decoding="async" /> <div class="page-banner-body"> <div class="container stack"> <p class="eyebrow">Docs</p> <h1 id="page-heading">Documentation</h1> <p class="lead">Install draft, run your first paper in a minute, and read the full command-line reference — with real terminal output at every step.</p> </div> </div> </section> <article class="section"> <div class="container doc-layout"> <div class="prose stack doc-main"> <p>draft is a command-line tool that turns a research PDF into a publication-ready Markdown article where every sentence is grounded in a quote-verified claim from the source. This page takes you from a clean machine to a checked, published article, then documents every flag, output and failure mode.</p> <p>New to the idea? Read <a href="/grounding/">how grounding works</a> first — it explains the gate that makes the output trustworthy. Ready to run it? Start below.</p> <h2 id="overview">Overview</h2> <p>A run moves a paper through four phases. Only two of them call a model; the rest are deterministic Go.</p> <ol> <li><strong>Read and section.</strong> The PDF is read to text and split into sections.</li> <li><strong>Extract and verify.</strong> Each section is mined for claims, and a claim survives only if its quote appears verbatim in the source and every number in it appears in that quote.</li> <li><strong>Write.</strong> The verified ledger — and nothing else — is arranged into an article in your house style.</li> <li><strong>Attribute and sign.</strong> Every sentence is mapped back to the claim behind it, and a C2PA manifest is written beside the article.</li> </ol> <div class="callout callout-note"> <span class="callout-label">Before you start</span> draft never asks for an API key. Online, it drives an AI coding-agent CLI you are already logged into; offline, it uses a local model. Your PDF is read on your machine. See <a href="/compliance/">provenance &amp; compliance</a> for exactly what leaves it. </div> <h2 id="install">Install</h2> <p>Pick one. Homebrew is the shortest path on macOS; <code>go install</code> works anywhere with a Go toolchain.</p> <p><strong>Homebrew (macOS)</strong></p> <pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">brew</span></span><span class="meta function-call arguments shell"> install<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>cask</span> sebastienrousseau/tap/draft</span>
+</span></code></pre> <p><strong>Go toolchain (any platform)</strong></p> <pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">go</span></span><span class="meta function-call arguments shell"> install github.com/sebastienrousseau/draft/cmd/draft@latest</span>
+</span></code></pre> <p><strong>From source</strong></p> <pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">git</span></span><span class="meta function-call arguments shell"> clone https://github.com/sebastienrousseau/draft</span>
 <span class="meta function-call shell"><span class="support function cd shell">cd</span></span><span class="meta function-call arguments shell"> draft</span> <span class="keyword operator logical and shell">&amp;&amp;</span> <span class="meta function-call shell"><span class="variable function shell">make</span></span><span class="meta function-call arguments shell"> build</span>
-</span></code></pre>
-<h3 id="dependencies-by-platform">Dependencies by platform</h3>
-<p>draft reads PDFs with <code>pdftotext</code> (Poppler) and, offline, writes with a local
-<a href="https://ollama.com">Ollama</a> model. <code>.docx</code> is read by <code>textutil</code> on macOS
-(built in) or by <code>--reader docling</code> anywhere.</p>
-<div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 1, scrollable horizontally" tabindex="0"><table class="table">
-<thead>
-<tr>
-<th scope="col">Platform</th>
-<th scope="col">Poppler (<code>pdftotext</code>)</th>
-<th scope="col">Ollama (offline writing)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="text-left"><strong>macOS</strong></td>
-<td class="text-left"><code>brew install poppler</code></td>
-<td class="text-left"><code>brew install ollama</code></td>
-</tr>
-<tr>
-<td class="text-left"><strong>Debian / Ubuntu</strong></td>
-<td class="text-left"><code>sudo apt-get install poppler-utils</code></td>
-<td class="text-left"><code>curl -fsSL https://ollama.com/install.sh | sh</code></td>
-</tr>
-<tr>
-<td class="text-left"><strong>Fedora</strong></td>
-<td class="text-left"><code>sudo dnf install poppler-utils</code></td>
-<td class="text-left"><code>curl -fsSL https://ollama.com/install.sh | sh</code></td>
-</tr>
-<tr>
-<td class="text-left"><strong>Windows</strong></td>
-<td class="text-left"><code>scoop install poppler</code> (or <code>choco install poppler</code>)</td>
-<td class="text-left">download from <a href="https://ollama.com/download">ollama.com/download</a></td>
-</tr>
-</tbody>
-</table></div></div>
-<p>You need Poppler only for PDF input, and Ollama only for offline runs.</p>
-<h2 id="quickstart">Quickstart</h2>
-<p>From a clean machine to a checked article in four steps.</p>
-<h3 id="1-check-the-machine">1. Check the machine</h3>
-<p><code>draft --doctor</code> reports what draft can find: readers, backends, and the paths
-it will read from and write to. You need one online backend <strong>or</strong> a running
-Ollama server.</p>
-<div class="figure">
-<div class="terminal">
-  <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft --doctor</span></div>
-  <div class="terminal-screen" tabindex="0" role="group" aria-label="draft --doctor output">
-<p class="tui-head">SOURCE TOOLING</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>pdftotext            /opt/homebrew/bin/pdftotext</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>docling              --reader docling: tables and structure, slower</p>
-<p class="tui-head">BACKENDS</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>claude               session provider</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>copilot              session provider</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>ollama               responding at http://127.0.0.1:11434</p>
-<p class="tui-head">PATHS</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>drafts (--out)       ~/Drop/Drafts</p>
-<p class="tui-out">Ready. Run draft --dry-run &lt;source&gt; to check a specific paper.</p>
-  </div>
-</div>
-<p class="term-caption">Real <code>draft --doctor</code> output. A green tick is a backend draft can use; run <code>--dry-run</code> to check one specific paper without calling a model.</p>
-</div>
-<h3 id="2-run-a-paper">2. Run a paper</h3>
-<p>Point draft at a PDF. In <code>auto</code> mode it picks the first backend you are logged
-into and shows a live view of the four phases as they run.</p>
-<pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"> <span class="string quoted double shell"><span class="punctuation definition string begin shell">&quot;</span>2603.23420.pdf<span class="punctuation definition string end shell">&quot;</span></span></span>
-</span></code></pre>
-<div class="figure">
-<div class="terminal">
-  <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft — live run</span></div>
-  <div class="terminal-screen" tabindex="0" role="group" aria-label="the draft terminal UI during a run">
-<p class="tui-headline"><span class="tui-wordmark">draft</span>  ⧇ Drafting Grounded Articles — claude · sonnet · 900–1200 words</p>
-<hr class="tui-rule">
-<div class="tui-cols">
-<div class="tui-col">
-<p class="tui-section">Queue</p>
-<p class="tui-phase tui-run"><span class="tui-count">[1/1]</span> <span class="tui-marker">⠙</span>2603.23420.pdf</p>
-<p class="tui-section">Pipeline</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Resolve source</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Read and section</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Extract claims</p>
-<p class="tui-phase tui-run"><span class="tui-marker">⠙</span>Write article</p>
-<p class="tui-phase tui-pending"><span class="tui-marker">·</span>Validate and save</p>
-<p class="tui-section">Log</p>
-<p class="tui-log">· read 5 section(s)</p>
-<p class="tui-log">· 6 claim(s) verified, 9 dropped</p>
-<p class="tui-log">· writing…</p>
-</div>
-<div class="tui-col">
-<p class="tui-section">Live Draft</p>
-<p class="tui-status"><span class="tui-marker tui-spin">⠙</span> writing, 342 words visible</p>
-<p><span aria-hidden="true"><span class="tui-progressbar">████████████████</span><span class="tui-progressempty">░░░░░░░░░░░░</span></span> <span class="tui-pct">57%</span></p>
-<p class="tui-preview">## Router-S: conditional compute at a fixed budget<br><br>Router-S reaches a validation loss of 3.41 against a dense baseline on an identical token budget — but the same evaluation reports that seed variance exceeds the gap being measured, which is the more important number to sit with.<br><br>Sparse routing is designed to cut the compute spent on tokens that are trivially predictable<span class="tui-pcursor">▋</span></p>
-</div>
-</div>
-<p class="tui-shortcuts">[q] quit · [j/k] up/down · [pgup/pgdn] page</p>
-  </div>
-</div>
-<p class="term-caption">The draft terminal UI mid-run. On the left, the queue and the five-phase pipeline with a live log; on the right, the <strong>Live Draft</strong> panel — a status line, a progress bar, and the grounded article previewing as it is written, sentence by sentence. Prefer no UI? Add <code>--print</code> (paths to stdout) or <code>--json</code> (one JSON object per job).</p>
-</div>
-<p>When it finishes, the summary line reports the result:</p>
-<div class="figure">
-<div class="terminal">
-  <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft — complete</span></div>
-  <div class="terminal-screen" tabindex="0" role="group" aria-label="a completed run">
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Resolve source</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Read and section</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Extract claims <span class="tui-note">· 6 verified, 9 dropped</span></p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Write article</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>Validate and save</p>
-<p class="tui-out">✓ 1,066 words via claude in 3m 54s · 16,230 tokens · $0.52</p>
-  </div>
-</div>
-<p class="term-caption">A finished run. Nine of fifteen candidate claims were dropped by the gate — that is grounded-by-construction working, not a bug. A thin source yields a short draft rather than a padded one.</p>
-</div>
-<h3 id="3-inspect-the-article-set">3. Inspect the article set</h3>
-<p>Each run writes one article as a dated set: three files that stay in sync, plus
-two a reader can check.</p>
-<pre tabindex="0" class="highlight language-text"><code class="language-text" data-lang="text"><span class="text plain">~/Drop/Drafts/2026-07-29/
+</span></code></pre> <h3 id="dependencies-by-platform">Dependencies by platform</h3> <p>draft reads PDFs with <code>pdftotext</code> (Poppler) and, offline, writes with a local <a href="https://ollama.com">Ollama</a> model. <code>.docx</code> is read by <code>textutil</code> on macOS (built in) or by <code>--reader docling</code> anywhere.</p> <div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 1, scrollable horizontally" tabindex="0"><table class="table"> <thead> <tr> <th scope="col">Platform</th> <th scope="col">Poppler (<code>pdftotext</code>)</th> <th scope="col">Ollama (offline writing)</th> </tr> </thead> <tbody> <tr> <td class="text-left"><strong>macOS</strong></td> <td class="text-left"><code>brew install poppler</code></td> <td class="text-left"><code>brew install ollama</code></td> </tr> <tr> <td class="text-left"><strong>Debian / Ubuntu</strong></td> <td class="text-left"><code>sudo apt-get install poppler-utils</code></td> <td class="text-left"><code>curl -fsSL https://ollama.com/install.sh | sh</code></td> </tr> <tr> <td class="text-left"><strong>Fedora</strong></td> <td class="text-left"><code>sudo dnf install poppler-utils</code></td> <td class="text-left"><code>curl -fsSL https://ollama.com/install.sh | sh</code></td> </tr> <tr> <td class="text-left"><strong>Windows</strong></td> <td class="text-left"><code>scoop install poppler</code> (or <code>choco install poppler</code>)</td> <td class="text-left">download from <a href="https://ollama.com/download">ollama.com/download</a></td> </tr> </tbody> </table></div></div> <p>You need Poppler only for PDF input, and Ollama only for offline runs.</p> <h2 id="quickstart">Quickstart</h2> <p>From a clean machine to a checked article in four steps.</p> <h3 id="1-check-the-machine">1. Check the machine</h3> <p><code>draft --doctor</code> reports what draft can find: readers, backends, and the paths it will read from and write to. You need one online backend <strong>or</strong> a running Ollama server.</p> <div class="figure"> <div class="terminal"> <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft --doctor</span></div> <div class="terminal-screen" tabindex="0" role="group" aria-label="draft --doctor output"> <p class="tui-head">SOURCE TOOLING</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>pdftotext /opt/homebrew/bin/pdftotext</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>docling --reader docling: tables and structure, slower</p> <p class="tui-head">BACKENDS</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>claude session provider</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>copilot session provider</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>ollama responding at http://127.0.0.1:11434</p> <p class="tui-head">PATHS</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>drafts (--out) ~/Drop/Drafts</p> <p class="tui-out">Ready. Run draft --dry-run &lt;source&gt; to check a specific paper.</p> </div> </div> <p class="term-caption">Real <code>draft --doctor</code> output. A green tick is a backend draft can use; run <code>--dry-run</code> to check one specific paper without calling a model.</p> </div> <h3 id="2-run-a-paper">2. Run a paper</h3> <p>Point draft at a PDF. In <code>auto</code> mode it picks the first backend you are logged into and shows a live view of the four phases as they run.</p> <pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"> <span class="string quoted double shell"><span class="punctuation definition string begin shell">&quot;</span>2603.23420.pdf<span class="punctuation definition string end shell">&quot;</span></span></span>
+</span></code></pre> <div class="figure"> <div class="terminal"> <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft — live run</span></div> <div class="terminal-screen" tabindex="0" role="group" aria-label="the draft terminal UI during a run"> <p class="tui-headline"><span class="tui-wordmark">draft</span> ⧇ Drafting Grounded Articles — claude · sonnet · 900–1200 words</p> <hr class="tui-rule"> <div class="tui-cols"> <div class="tui-col"> <p class="tui-section">Queue</p> <p class="tui-phase tui-run"><span class="tui-count">[1/1]</span> <span class="tui-marker">⠙</span>2603.23420.pdf</p> <p class="tui-section">Pipeline</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Resolve source</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Read and section</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Extract claims</p> <p class="tui-phase tui-run"><span class="tui-marker">⠙</span>Write article</p> <p class="tui-phase tui-pending"><span class="tui-marker">·</span>Validate and save</p> <p class="tui-section">Log</p> <p class="tui-log">· read 5 section(s)</p> <p class="tui-log">· 6 claim(s) verified, 9 dropped</p> <p class="tui-log">· writing…</p> </div> <div class="tui-col"> <p class="tui-section">Live Draft</p> <p class="tui-status"><span class="tui-marker tui-spin">⠙</span> writing, 342 words visible</p> <p><span aria-hidden="true"><span class="tui-progressbar">████████████████</span><span class="tui-progressempty">░░░░░░░░░░░░</span></span> <span class="tui-pct">57%</span></p> <p class="tui-preview">## Router-S: conditional compute at a fixed budget<br><br>Router-S reaches a validation loss of 3.41 against a dense baseline on an identical token budget — but the same evaluation reports that seed variance exceeds the gap being measured, which is the more important number to sit with.<br><br>Sparse routing is designed to cut the compute spent on tokens that are trivially predictable<span class="tui-pcursor">▋</span></p> </div> </div> <p class="tui-shortcuts">[q] quit · [j/k] up/down · [pgup/pgdn] page</p> </div> </div> <p class="term-caption">The draft terminal UI mid-run. On the left, the queue and the five-phase pipeline with a live log; on the right, the <strong>Live Draft</strong> panel — a status line, a progress bar, and the grounded article previewing as it is written, sentence by sentence. Prefer no UI? Add <code>--print</code> (paths to stdout) or <code>--json</code> (one JSON object per job).</p> </div> <p>When it finishes, the summary line reports the result:</p> <div class="figure"> <div class="terminal"> <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft — complete</span></div> <div class="terminal-screen" tabindex="0" role="group" aria-label="a completed run"> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Resolve source</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Read and section</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Extract claims <span class="tui-note">· 6 verified, 9 dropped</span></p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Write article</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>Validate and save</p> <p class="tui-out">✓ 1,066 words via claude in 3m 54s · 16,230 tokens · $0.52</p> </div> </div> <p class="term-caption">A finished run. Nine of fifteen candidate claims were dropped by the gate — that is grounded-by-construction working, not a bug. A thin source yields a short draft rather than a padded one.</p> </div> <h3 id="3-inspect-the-article-set">3. Inspect the article set</h3> <p>Each run writes one article as a dated set: three files that stay in sync, plus two a reader can check.</p> <pre tabindex="0" class="highlight language-text"><code class="language-text" data-lang="text"><span class="text plain">~/Drop/Drafts/2026-07-29/
 ├── source/2026-07-29-&lt;slug&gt;-body.md          # the article — edit this
 ├── yaml/2026-07-29-&lt;slug&gt;-frontmatter.yaml   # adjacent frontmatter
 ├── final/2026-07-29-&lt;slug&gt;-final.md          # combined, ready to publish
 └── provenance/
     ├── 2026-07-29-&lt;slug&gt;-attribution.json    # which claim backs each sentence
     └── 2026-07-29-&lt;slug&gt;-c2pa.json           # C2PA manifest
-</span></code></pre>
-<p>Edit the body, then regenerate the other two in place with
-<code>draft --frontmatter &lt;body.md&gt;</code>. Your curated fields are preserved; only missing
-ones are rebuilt. See <a href="#the-article-set">the article set</a> for the rules.</p>
-<h3 id="4-verify-it">4. Verify it</h3>
-<p><code>draft --verify</code> recomputes the digests and confirms the article still matches
-the ledger it was written from.</p>
-<div class="figure">
-<div class="terminal">
-  <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft --verify …-final.md</span></div>
-  <div class="terminal-screen" tabindex="0" role="group" aria-label="draft --verify output">
-<p class="tui-head">PROVENANCE</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>made by            draft 0.0.35</p>
-<p class="tui-phase tui-pending"><span class="tui-marker">·</span>written with       claude sonnet</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>article            unchanged since it was written (64261b97…)</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>claim ledger       matches the verified claims</p>
-<p class="tui-head">GROUNDING</p>
-<p class="tui-phase tui-pending"><span class="tui-marker">·</span>claims             6 verified</p>
-<p class="tui-phase tui-pending"><span class="tui-marker">·</span>attribution        13 of 36 sentences rest on a claim</p>
-<p class="tui-head">SOURCES</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>two-column.pdf     unchanged since it was read</p>
-<p class="tui-out">Verified. The article matches the provenance written beside it.</p>
-  </div>
-</div>
-<p class="term-caption">Edit a sentence the ledger did not support and re-run this: verification fails. Download a real, verifiable set on the <a href="/compliance/">provenance &amp; compliance</a> page and run <code>--verify</code> on it yourself.</p>
-</div>
-<h2 id="the-run-phase-by-phase">The run, phase by phase</h2>
-<p>The live view above maps one-to-one onto the pipeline. Each phase reports as it
-completes:</p>
-<div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 2, scrollable horizontally" tabindex="0"><table class="table">
-<thead>
-<tr>
-<th scope="col">Phase</th>
-<th scope="col">What happens</th>
-<th scope="col">Model call?</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="text-left"><strong>Resolve source</strong></td>
-<td class="text-left">Locate the file; bare names resolve against <code>~/Drop/Drafts/Sources</code>.</td>
-<td class="text-left">No</td>
-</tr>
-<tr>
-<td class="text-left"><strong>Read and section</strong></td>
-<td class="text-left"><code>pdftotext</code> (or <code>--reader docling</code>) extracts text; it is split into sections.</td>
-<td class="text-left">No</td>
-</tr>
-<tr>
-<td class="text-left"><strong>Extract claims</strong></td>
-<td class="text-left">One call per section mines claims; each is checked against the source and dropped unless its quote is verbatim.</td>
-<td class="text-left">Yes</td>
-</tr>
-<tr>
-<td class="text-left"><strong>Write article</strong></td>
-<td class="text-left">One call arranges the verified ledger into an article in your house style.</td>
-<td class="text-left">Yes</td>
-</tr>
-<tr>
-<td class="text-left"><strong>Validate and save</strong></td>
-<td class="text-left">House-style checks run; the set is written with attribution and a C2PA manifest.</td>
-<td class="text-left">No</td>
-</tr>
-</tbody>
-</table></div></div>
-<div class="callout callout-tip">
-<span class="callout-label">Tip</span>
-The deterministic path — read, section, gate, validate — runs in about a tenth
-of a second on a 62-page paper. Everything else is model latency, which depends
-on your engine, not on draft. See the <a href="/benchmarks/">benchmarks</a>.
-</div>
-<h2 id="choosing-an-engine">Choosing an engine</h2>
-<p>In <code>auto</code> mode draft walks a preference list and uses the first backend you are
-logged into. Force one with <code>--engine &lt;name&gt;</code>, or split the two model phases
-with <code>--extract-engine</code> and <code>--write-engine</code>.</p>
-<p><strong>Verified, used by auto mode:</strong> <code>claude</code>, <code>copilot</code>, <code>codex</code>, <code>grok</code>, <code>agy</code>,
-<code>cursor-agent</code>.</p>
-<p><strong>Experimental</strong> (invocation correct, output unverified; auto uses them only
-with <code>--experimental</code>): <code>amp</code>, <code>crush</code>, <code>goose</code>, <code>qwen</code>, <code>gemini-acp</code>,
-<code>codex-acp</code>.</p>
-<p><strong>Offline:</strong> <code>--engine ollama</code> runs the whole pipeline against a local model. If
-an online call fails because you are offline, draft fails over to Ollama and
-stays there for the rest of the run.</p>
-<div class="callout callout-note">
-<span class="callout-label">No API key</span>
-A session backend uses that tool's own logged-in session — the same credentials
-you already use with the CLI directly. draft stores no keys and adds no network
-calls of its own.
-</div>
-<p><strong>Escape hatch (opt-in):</strong> on a machine with no agent CLI, <code>--engine api:anthropic</code> or <code>--engine api:openai</code> calls a hosted API directly, reading
-your own key from <code>ANTHROPIC_API_KEY</code> or <code>OPENAI_API_KEY</code>. It is never chosen by
-<code>auto</code> mode — the keyless agent-session path stays the default — and it fails
-over to Ollama like any other backend.</p>
-<h2 id="readers">Readers</h2>
-<div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 3, scrollable horizontally" tabindex="0"><table class="table">
-<thead>
-<tr>
-<th scope="col">Reader</th>
-<th scope="col">Use it for</th>
-<th scope="col">Speed</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="text-left"><code>pdftotext</code> (default)</td>
-<td class="text-left">Most PDFs. A 62-page paper in about 110 ms.</td>
-<td class="text-left">Fast</td>
-</tr>
-<tr>
-<td class="text-left"><code>--reader docling</code></td>
-<td class="text-left">Papers where tables and structure matter; reads PDF and DOCX on every platform. Mines table cells into claims.</td>
-<td class="text-left">Slower</td>
-</tr>
-</tbody>
-</table></div></div>
-<p>PDF, Markdown, plain text and DOCX are all accepted, and so is <strong>LaTeX
-(<code>.tex</code>)</strong> — read directly with no external tool, keeping a formula as exact
-text where <code>pdftotext</code> would scramble it.</p>
-<h2 id="command-reference">Command reference</h2>
-<pre tabindex="0" class="highlight language-text"><code class="language-text" data-lang="text"><span class="text plain">draft [flags] &lt;source&gt; [more-sources...]
-</span></code></pre>
-<p>Bare filenames resolve against <code>~/Drop/Drafts/Sources</code>. Each source becomes its
-own draft, processed as a queue.</p>
-<h3 id="engine-and-model">Engine and model</h3>
-<div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 4, scrollable horizontally" tabindex="0"><table class="table">
-<thead>
-<tr>
-<th scope="col">Flag</th>
-<th scope="col">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="text-left"><code>--engine &lt;mode&gt;</code></td>
-<td class="text-left"><code>auto</code> (default), <code>ollama</code>, a provider name, or <code>api:&lt;provider&gt;</code></td>
-</tr>
-<tr>
-<td class="text-left"><code>--extract-engine &lt;m&gt;</code></td>
-<td class="text-left">Backend for claim extraction (default: <code>--engine</code>)</td>
-</tr>
-<tr>
-<td class="text-left"><code>--write-engine &lt;m&gt;</code></td>
-<td class="text-left">Backend for writing (default: <code>--engine</code>)</td>
-</tr>
-<tr>
-<td class="text-left"><code>--model &lt;name&gt;</code></td>
-<td class="text-left">Session-provider model override (e.g. <code>opus</code>)</td>
-</tr>
-<tr>
-<td class="text-left"><code>--experimental</code></td>
-<td class="text-left">Let auto mode use experimental providers</td>
-</tr>
-<tr>
-<td class="text-left"><code>--num-ctx &lt;n&gt;</code></td>
-<td class="text-left">Ollama context window (default <code>8192</code>)</td>
-</tr>
-<tr>
-<td class="text-left"><code>--num-predict &lt;n&gt;</code></td>
-<td class="text-left">Ollama max output tokens (default <code>6000</code>)</td>
-</tr>
-</tbody>
-</table></div></div>
-<h3 id="reading-and-grounding">Reading and grounding</h3>
-<div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 5, scrollable horizontally" tabindex="0"><table class="table">
-<thead>
-<tr>
-<th scope="col">Flag</th>
-<th scope="col">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="text-left"><code>--reader &lt;name&gt;</code></td>
-<td class="text-left"><code>pdftotext</code> (default) or <code>docling</code></td>
-</tr>
-<tr>
-<td class="text-left"><code>--style &lt;file&gt;</code></td>
-<td class="text-left">JSON house-style file: word band, banned vocabulary, language variant</td>
-</tr>
-<tr>
-<td class="text-left"><code>--strict-numbers</code></td>
-<td class="text-left">Fail on a number found in no verified claim</td>
-</tr>
-<tr>
-<td class="text-left"><code>--second-gate</code></td>
-<td class="text-left">Opt-in semantic pass: drop verified claims a local model finds unsupported by their quote</td>
-</tr>
-<tr>
-<td class="text-left"><code>--no-cache</code></td>
-<td class="text-left">Re-extract instead of reusing cached claims</td>
-</tr>
-<tr>
-<td class="text-left"><code>--clear-cache</code></td>
-<td class="text-left">Delete every cached claim extraction and exit</td>
-</tr>
-</tbody>
-</table></div></div>
-<h3 id="output-and-workflow">Output and workflow</h3>
-<div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 6, scrollable horizontally" tabindex="0"><table class="table">
-<thead>
-<tr>
-<th scope="col">Flag</th>
-<th scope="col">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="text-left"><code>--out &lt;dir&gt;</code></td>
-<td class="text-left">Directory to write drafts into (default <code>~/Drop/Drafts</code>)</td>
-</tr>
-<tr>
-<td class="text-left"><code>--sources-dir &lt;dir&gt;</code></td>
-<td class="text-left">Directory bare filenames resolve against</td>
-</tr>
-<tr>
-<td class="text-left"><code>--merge</code></td>
-<td class="text-left">Combine all sources into one draft</td>
-</tr>
-<tr>
-<td class="text-left"><code>--force-new</code></td>
-<td class="text-left">Draft even if today's folder already has one</td>
-</tr>
-<tr>
-<td class="text-left"><code>--resume</code></td>
-<td class="text-left">Reuse a verified claim ledger from an earlier attempt</td>
-</tr>
-<tr>
-<td class="text-left"><code>--review &lt;draft.md&gt;</code></td>
-<td class="text-left">Enhance an existing draft with surgical edits</td>
-</tr>
-<tr>
-<td class="text-left"><code>--frontmatter &lt;file&gt;</code></td>
-<td class="text-left">Regenerate frontmatter and the final article</td>
-</tr>
-<tr>
-<td class="text-left"><code>--verify &lt;file&gt;</code></td>
-<td class="text-left">Check an article against its provenance, and exit</td>
-</tr>
-<tr>
-<td class="text-left"><code>--keep-artifacts</code></td>
-<td class="text-left">Keep prompt/ledger files beside a successful draft</td>
-</tr>
-</tbody>
-</table></div></div>
-<h3 id="modes-and-info">Modes and info</h3>
-<div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 7, scrollable horizontally" tabindex="0"><table class="table">
-<thead>
-<tr>
-<th scope="col">Flag</th>
-<th scope="col">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="text-left"><code>--print</code></td>
-<td class="text-left">Run without the UI; print draft paths to stdout</td>
-</tr>
-<tr>
-<td class="text-left"><code>--json</code></td>
-<td class="text-left">Machine-readable output: one JSON object per job, or a verification record with <code>--verify</code></td>
-</tr>
-<tr>
-<td class="text-left"><code>--dry-run</code></td>
-<td class="text-left">Report what a run would do, without calling a model</td>
-</tr>
-<tr>
-<td class="text-left"><code>--doctor</code></td>
-<td class="text-left">Check that this machine can run draft, and exit</td>
-</tr>
-<tr>
-<td class="text-left"><code>--completion &lt;sh&gt;</code></td>
-<td class="text-left">Print a completion script: <code>bash</code>, <code>zsh</code>, or <code>fish</code></td>
-</tr>
-<tr>
-<td class="text-left"><code>--version</code></td>
-<td class="text-left">Print version and exit</td>
-</tr>
-<tr>
-<td class="text-left"><code>-h, --help</code></td>
-<td class="text-left">Show help</td>
-</tr>
-</tbody>
-</table></div></div>
-<h3 id="examples">Examples</h3>
-<pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"> <span class="string quoted double shell"><span class="punctuation definition string begin shell">&quot;</span>2603.23420.pdf<span class="punctuation definition string end shell">&quot;</span></span>                  <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> one paper</span><span class="comment line number-sign shell">
+</span></code></pre> <p>Edit the body, then regenerate the other two in place with <code>draft --frontmatter &lt;body.md&gt;</code>. Your curated fields are preserved; only missing ones are rebuilt. See <a href="#the-article-set">the article set</a> for the rules.</p> <h3 id="4-verify-it">4. Verify it</h3> <p><code>draft --verify</code> recomputes the digests and confirms the article still matches the ledger it was written from.</p> <div class="figure"> <div class="terminal"> <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft --verify …-final.md</span></div> <div class="terminal-screen" tabindex="0" role="group" aria-label="draft --verify output"> <p class="tui-head">PROVENANCE</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>made by draft 0.0.35</p> <p class="tui-phase tui-pending"><span class="tui-marker">·</span>written with claude sonnet</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>article unchanged since it was written (64261b97…)</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>claim ledger matches the verified claims</p> <p class="tui-head">GROUNDING</p> <p class="tui-phase tui-pending"><span class="tui-marker">·</span>claims 6 verified</p> <p class="tui-phase tui-pending"><span class="tui-marker">·</span>attribution 13 of 36 sentences rest on a claim</p> <p class="tui-head">SOURCES</p> <p class="tui-phase tui-done"><span class="tui-marker">✓</span>two-column.pdf unchanged since it was read</p> <p class="tui-out">Verified. The article matches the provenance written beside it.</p> </div> </div> <p class="term-caption">Edit a sentence the ledger did not support and re-run this: verification fails. Download a real, verifiable set on the <a href="/compliance/">provenance &amp; compliance</a> page and run <code>--verify</code> on it yourself.</p> </div> <h2 id="the-run-phase-by-phase">The run, phase by phase</h2> <p>The live view above maps one-to-one onto the pipeline. Each phase reports as it completes:</p> <div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 2, scrollable horizontally" tabindex="0"><table class="table"> <thead> <tr> <th scope="col">Phase</th> <th scope="col">What happens</th> <th scope="col">Model call?</th> </tr> </thead> <tbody> <tr> <td class="text-left"><strong>Resolve source</strong></td> <td class="text-left">Locate the file; bare names resolve against <code>~/Drop/Drafts/Sources</code>.</td> <td class="text-left">No</td> </tr> <tr> <td class="text-left"><strong>Read and section</strong></td> <td class="text-left"><code>pdftotext</code> (or <code>--reader docling</code>) extracts text; it is split into sections.</td> <td class="text-left">No</td> </tr> <tr> <td class="text-left"><strong>Extract claims</strong></td> <td class="text-left">One call per section mines claims; each is checked against the source and dropped unless its quote is verbatim.</td> <td class="text-left">Yes</td> </tr> <tr> <td class="text-left"><strong>Write article</strong></td> <td class="text-left">One call arranges the verified ledger into an article in your house style.</td> <td class="text-left">Yes</td> </tr> <tr> <td class="text-left"><strong>Validate and save</strong></td> <td class="text-left">House-style checks run; the set is written with attribution and a C2PA manifest.</td> <td class="text-left">No</td> </tr> </tbody> </table></div></div> <div class="callout callout-tip"> <span class="callout-label">Tip</span> The deterministic path — read, section, gate, validate — runs in about a tenth of a second on a 62-page paper. Everything else is model latency, which depends on your engine, not on draft. See the <a href="/benchmarks/">benchmarks</a>. </div> <h2 id="choosing-an-engine">Choosing an engine</h2> <p>In <code>auto</code> mode draft walks a preference list and uses the first backend you are logged into. Force one with <code>--engine &lt;name&gt;</code>, or split the two model phases with <code>--extract-engine</code> and <code>--write-engine</code>.</p> <p><strong>Verified, used by auto mode:</strong> <code>claude</code>, <code>copilot</code>, <code>codex</code>, <code>grok</code>, <code>agy</code>, <code>cursor-agent</code>.</p> <p><strong>Experimental</strong> (invocation correct, output unverified; auto uses them only with <code>--experimental</code>): <code>amp</code>, <code>crush</code>, <code>goose</code>, <code>qwen</code>, <code>gemini-acp</code>, <code>codex-acp</code>.</p> <p><strong>Offline:</strong> <code>--engine ollama</code> runs the whole pipeline against a local model. If an online call fails because you are offline, draft fails over to Ollama and stays there for the rest of the run.</p> <div class="callout callout-note"> <span class="callout-label">No API key</span> A session backend uses that tool's own logged-in session — the same credentials you already use with the CLI directly. draft stores no keys and adds no network calls of its own. </div> <p><strong>Escape hatch (opt-in):</strong> on a machine with no agent CLI, <code>--engine api:anthropic</code> or <code>--engine api:openai</code> calls a hosted API directly, reading your own key from <code>ANTHROPIC_API_KEY</code> or <code>OPENAI_API_KEY</code>. It is never chosen by <code>auto</code> mode — the keyless agent-session path stays the default — and it fails over to Ollama like any other backend.</p> <h2 id="readers">Readers</h2> <div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 3, scrollable horizontally" tabindex="0"><table class="table"> <thead> <tr> <th scope="col">Reader</th> <th scope="col">Use it for</th> <th scope="col">Speed</th> </tr> </thead> <tbody> <tr> <td class="text-left"><code>pdftotext</code> (default)</td> <td class="text-left">Most PDFs. A 62-page paper in about 110 ms.</td> <td class="text-left">Fast</td> </tr> <tr> <td class="text-left"><code>--reader docling</code></td> <td class="text-left">Papers where tables and structure matter; reads PDF and DOCX on every platform. Mines table cells into claims.</td> <td class="text-left">Slower</td> </tr> </tbody> </table></div></div> <p>PDF, Markdown, plain text and DOCX are all accepted, and so is <strong>LaTeX (<code>.tex</code>)</strong> — read directly with no external tool, keeping a formula as exact text where <code>pdftotext</code> would scramble it.</p> <h2 id="command-reference">Command reference</h2> <pre tabindex="0" class="highlight language-text"><code class="language-text" data-lang="text"><span class="text plain">draft [flags] &lt;source&gt; [more-sources...]
+</span></code></pre> <p>Bare filenames resolve against <code>~/Drop/Drafts/Sources</code>. Each source becomes its own draft, processed as a queue.</p> <h3 id="engine-and-model">Engine and model</h3> <div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 4, scrollable horizontally" tabindex="0"><table class="table"> <thead> <tr> <th scope="col">Flag</th> <th scope="col">Description</th> </tr> </thead> <tbody> <tr> <td class="text-left"><code>--engine &lt;mode&gt;</code></td> <td class="text-left"><code>auto</code> (default), <code>ollama</code>, a provider name, or <code>api:&lt;provider&gt;</code></td> </tr> <tr> <td class="text-left"><code>--extract-engine &lt;m&gt;</code></td> <td class="text-left">Backend for claim extraction (default: <code>--engine</code>)</td> </tr> <tr> <td class="text-left"><code>--write-engine &lt;m&gt;</code></td> <td class="text-left">Backend for writing (default: <code>--engine</code>)</td> </tr> <tr> <td class="text-left"><code>--model &lt;name&gt;</code></td> <td class="text-left">Session-provider model override (e.g. <code>opus</code>)</td> </tr> <tr> <td class="text-left"><code>--experimental</code></td> <td class="text-left">Let auto mode use experimental providers</td> </tr> <tr> <td class="text-left"><code>--num-ctx &lt;n&gt;</code></td> <td class="text-left">Ollama context window (default <code>8192</code>)</td> </tr> <tr> <td class="text-left"><code>--num-predict &lt;n&gt;</code></td> <td class="text-left">Ollama max output tokens (default <code>6000</code>)</td> </tr> </tbody> </table></div></div> <h3 id="reading-and-grounding">Reading and grounding</h3> <div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 5, scrollable horizontally" tabindex="0"><table class="table"> <thead> <tr> <th scope="col">Flag</th> <th scope="col">Description</th> </tr> </thead> <tbody> <tr> <td class="text-left"><code>--reader &lt;name&gt;</code></td> <td class="text-left"><code>pdftotext</code> (default) or <code>docling</code></td> </tr> <tr> <td class="text-left"><code>--style &lt;file&gt;</code></td> <td class="text-left">JSON house-style file: word band, banned vocabulary, language variant</td> </tr> <tr> <td class="text-left"><code>--strict-numbers</code></td> <td class="text-left">Fail on a number found in no verified claim</td> </tr> <tr> <td class="text-left"><code>--second-gate</code></td> <td class="text-left">Opt-in semantic pass: drop verified claims a local model finds unsupported by their quote</td> </tr> <tr> <td class="text-left"><code>--no-cache</code></td> <td class="text-left">Re-extract instead of reusing cached claims</td> </tr> <tr> <td class="text-left"><code>--clear-cache</code></td> <td class="text-left">Delete every cached claim extraction and exit</td> </tr> </tbody> </table></div></div> <h3 id="output-and-workflow">Output and workflow</h3> <div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 6, scrollable horizontally" tabindex="0"><table class="table"> <thead> <tr> <th scope="col">Flag</th> <th scope="col">Description</th> </tr> </thead> <tbody> <tr> <td class="text-left"><code>--out &lt;dir&gt;</code></td> <td class="text-left">Directory to write drafts into (default <code>~/Drop/Drafts</code>)</td> </tr> <tr> <td class="text-left"><code>--sources-dir &lt;dir&gt;</code></td> <td class="text-left">Directory bare filenames resolve against</td> </tr> <tr> <td class="text-left"><code>--merge</code></td> <td class="text-left">Combine all sources into one draft</td> </tr> <tr> <td class="text-left"><code>--force-new</code></td> <td class="text-left">Draft even if today's folder already has one</td> </tr> <tr> <td class="text-left"><code>--resume</code></td> <td class="text-left">Reuse a verified claim ledger from an earlier attempt</td> </tr> <tr> <td class="text-left"><code>--review &lt;draft.md&gt;</code></td> <td class="text-left">Enhance an existing draft with surgical edits</td> </tr> <tr> <td class="text-left"><code>--frontmatter &lt;file&gt;</code></td> <td class="text-left">Regenerate frontmatter and the final article</td> </tr> <tr> <td class="text-left"><code>--verify &lt;file&gt;</code></td> <td class="text-left">Check an article against its provenance, and exit</td> </tr> <tr> <td class="text-left"><code>--keep-artifacts</code></td> <td class="text-left">Keep prompt/ledger files beside a successful draft</td> </tr> </tbody> </table></div></div> <h3 id="modes-and-info">Modes and info</h3> <div class="table-responsive"><div class="table-wrap ssg-table-scroll" role="region" aria-label="Table 7, scrollable horizontally" tabindex="0"><table class="table"> <thead> <tr> <th scope="col">Flag</th> <th scope="col">Description</th> </tr> </thead> <tbody> <tr> <td class="text-left"><code>--print</code></td> <td class="text-left">Run without the UI; print draft paths to stdout</td> </tr> <tr> <td class="text-left"><code>--json</code></td> <td class="text-left">Machine-readable output: one JSON object per job, or a verification record with <code>--verify</code></td> </tr> <tr> <td class="text-left"><code>--dry-run</code></td> <td class="text-left">Report what a run would do, without calling a model</td> </tr> <tr> <td class="text-left"><code>--doctor</code></td> <td class="text-left">Check that this machine can run draft, and exit</td> </tr> <tr> <td class="text-left"><code>--completion &lt;sh&gt;</code></td> <td class="text-left">Print a completion script: <code>bash</code>, <code>zsh</code>, or <code>fish</code></td> </tr> <tr> <td class="text-left"><code>--version</code></td> <td class="text-left">Print version and exit</td> </tr> <tr> <td class="text-left"><code>-h, --help</code></td> <td class="text-left">Show help</td> </tr> </tbody> </table></div></div> <h3 id="examples">Examples</h3> <pre tabindex="0" class="highlight language-sh"><code class="language-sh" data-lang="sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"> <span class="string quoted double shell"><span class="punctuation definition string begin shell">&quot;</span>2603.23420.pdf<span class="punctuation definition string end shell">&quot;</span></span>                  <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> one paper</span><span class="comment line number-sign shell">
 </span></span><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"> a.pdf b.pdf c.pdf                 <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> three drafts, queued</span><span class="comment line number-sign shell">
 </span></span><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>merge</span> notes.md paper.pdf        <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> combine into a single draft</span><span class="comment line number-sign shell">
 </span></span><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>engine</span> ollama paper.pdf         <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> force the local model</span><span class="comment line number-sign shell">
 </span></span><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>review</span> draft.md paper.pdf       <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> enhance an existing draft</span><span class="comment line number-sign shell">
 </span></span><span class="meta function-call shell"><span class="variable function shell">draft</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>frontmatter</span> source/x-body.md    <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> regenerate the yaml + final set</span><span class="comment line number-sign shell">
-</span></span></span></code></pre>
-<h2 id="the-article-set">The article set</h2>
-<p><strong>One article. Three files. Always in sync.</strong> Plus two a reader can check. Edit
-the body, then run <code>draft --frontmatter &lt;body.md&gt;</code> to regenerate the frontmatter
-and combined document. Three rules make that safe to run at any time:</p>
-<ol>
-<li><strong>The filename is the article's identity.</strong> Its date and slug drive every URL
-in the frontmatter. Retitle the article and the permalink holds.</li>
-<li><strong>Your edits always win.</strong> Curated fields are preserved verbatim; only missing
-ones are generated. Delete a field to have it rebuilt.</li>
-<li><strong>Unchanged input is a no-op.</strong> Reprocessing a set that has not changed
-rewrites every file byte for byte identically.</li>
-</ol>
-<p>The provenance pair is written once, by the run that produced the article, and
-is not regenerated — it describes the article the ledger was verified against.</p>
-<h2 id="provenance-and-verification">Provenance and verification</h2>
-<p>Every set ships a per-sentence attribution file and a C2PA manifest.
-<code>draft --verify &lt;final.md&gt;</code> recomputes the digests and reports whether the
-article, the ledger and the sources are all unchanged. It is the reader's check,
-not just yours — anyone with the files can run it.</p>
-<p><strong>Signed credentials (opt-in).</strong> Configure a signing certificate chain and key
-(<code>DRAFT_C2PA_CERT</code> / <code>DRAFT_C2PA_KEY</code>, with <code>c2patool</code> installed) and draft also
-writes a signed, detached <code>.c2pa</code> credential bound to the article; <code>draft --verify</code> then validates its signature and trust chain as well as the digests.
-Without a certificate the manifest stays an unsigned definition, exactly as
-before.</p>
-<p><strong>A portable record.</strong> <code>draft --verify --json</code> prints a self-contained
-<code>draft.verification-record/v1</code> — the article digest and whether it matches, the
-grounding summary, the signature state, and the overall verdict — that a script
-or another tool can consume and re-check without the CLI.</p>
-<p>See <a href="/compliance/">provenance &amp; compliance</a> for what the manifest contains,
-how it maps to AI-disclosure rules, and a real set you can download and verify.</p>
-<h2 id="house-style">House style</h2>
-<p><code>--style &lt;file&gt;</code> points draft at a JSON house-style file: a word band, a banned
-vocabulary, and a language variant. Style is <strong>enforced</strong> on the finished draft,
-not merely requested — a draft that breaks a rule is corrected, not shipped.</p>
-<h2 id="configuration-and-environment">Configuration and environment</h2>
-<p>Most flags have an environment-variable equivalent, useful for CI or a shared
-default:</p>
-<pre tabindex="0" class="highlight language-text"><code class="language-text" data-lang="text"><span class="text plain">DRAFT_ENGINE, DRAFT_EXTRACT_ENGINE, DRAFT_WRITE_ENGINE, DRAFT_EDIT_ENGINE,
+</span></span></span></code></pre> <h2 id="the-article-set">The article set</h2> <p><strong>One article. Three files. Always in sync.</strong> Plus two a reader can check. Edit the body, then run <code>draft --frontmatter &lt;body.md&gt;</code> to regenerate the frontmatter and combined document. Three rules make that safe to run at any time:</p> <ol> <li><strong>The filename is the article's identity.</strong> Its date and slug drive every URL in the frontmatter. Retitle the article and the permalink holds.</li> <li><strong>Your edits always win.</strong> Curated fields are preserved verbatim; only missing ones are generated. Delete a field to have it rebuilt.</li> <li><strong>Unchanged input is a no-op.</strong> Reprocessing a set that has not changed rewrites every file byte for byte identically.</li> </ol> <p>The provenance pair is written once, by the run that produced the article, and is not regenerated — it describes the article the ledger was verified against.</p> <h2 id="provenance-and-verification">Provenance and verification</h2> <p>Every set ships a per-sentence attribution file and a C2PA manifest. <code>draft --verify &lt;final.md&gt;</code> recomputes the digests and reports whether the article, the ledger and the sources are all unchanged. It is the reader's check, not just yours — anyone with the files can run it.</p> <p><strong>Signed credentials (opt-in).</strong> Configure a signing certificate chain and key (<code>DRAFT_C2PA_CERT</code> / <code>DRAFT_C2PA_KEY</code>, with <code>c2patool</code> installed) and draft also writes a signed, detached <code>.c2pa</code> credential bound to the article; <code>draft --verify</code> then validates its signature and trust chain as well as the digests. Without a certificate the manifest stays an unsigned definition, exactly as before.</p> <p><strong>A portable record.</strong> <code>draft --verify --json</code> prints a self-contained <code>draft.verification-record/v1</code> — the article digest and whether it matches, the grounding summary, the signature state, and the overall verdict — that a script or another tool can consume and re-check without the CLI.</p> <p>See <a href="/compliance/">provenance &amp; compliance</a> for what the manifest contains, how it maps to AI-disclosure rules, and a real set you can download and verify.</p> <h2 id="house-style">House style</h2> <p><code>--style &lt;file&gt;</code> points draft at a JSON house-style file: a word band, a banned vocabulary, and a language variant. Style is <strong>enforced</strong> on the finished draft, not merely requested — a draft that breaks a rule is corrected, not shipped.</p> <h2 id="configuration-and-environment">Configuration and environment</h2> <p>Most flags have an environment-variable equivalent, useful for CI or a shared default:</p> <pre tabindex="0" class="highlight language-text"><code class="language-text" data-lang="text"><span class="text plain">DRAFT_ENGINE, DRAFT_EXTRACT_ENGINE, DRAFT_WRITE_ENGINE, DRAFT_EDIT_ENGINE,
 DRAFT_MODEL_SESSION, DRAFT_MODEL, DRAFT_WRITE_MODEL, DRAFT_EXTRACT_MODEL,
 DRAFT_EDIT_MODEL, DRAFT_NUM_CTX, DRAFT_NUM_PREDICT, DRAFT_STRICT_NUMBERS,
 DRAFT_SECOND_GATE, DRAFT_READER, DRAFT_DRAFTS_DIR, DRAFT_SOURCES_DIR,
 DRAFT_CACHE_DIR, DRAFT_NO_CACHE, DRAFT_C2PA_CERT, DRAFT_C2PA_KEY,
 DRAFT_C2PA_ALG, OLLAMA_HOST
-</span></code></pre>
-<p>Set <code>DRAFT_SHOW_LOGO=0</code> to suppress the nib mark in <code>--help</code>. Publisher identity
-for the C2PA manifest is configured with the <code>DRAFT_SITE_*</code> variables.</p>
-<h3 id="config-files">Config files</h3>
-<p>For defaults you would otherwise repeat, draft reads a project <code>draft.toml</code> in
-the working directory and a user <code>~/.config/draft/config.toml</code> (honouring
-<code>XDG_CONFIG_HOME</code>). They set the same settings as the flags — <code>engine</code>,
-<code>extract-engine</code>, <code>write-engine</code>, <code>edit-engine</code>, <code>reader</code>, <code>model</code>, the Ollama
-models, <code>out</code>, <code>sources-dir</code>, <code>style</code>, and the <code>c2pa-cert</code> / <code>c2pa-key</code> /
-<code>c2pa-alg</code> signing keys.</p>
-<p>Precedence is <strong>flags &gt; environment &gt; project file &gt; user file &gt;
-built-in default</strong>, so adding a config file never changes what an existing
-command already does. <code>DRAFT_CONFIG</code> names an explicit file; <code>DRAFT_NO_CONFIG</code>
-disables the layer. The parser is a dependency-free flat <code>key = value</code> reader —
-no new module.</p>
-<pre tabindex="0" class="highlight language-toml"><code class="language-toml" data-lang="toml"><span class="text plain"># draft.toml
+</span></code></pre> <p>Set <code>DRAFT_SHOW_LOGO=0</code> to suppress the nib mark in <code>--help</code>. Publisher identity for the C2PA manifest is configured with the <code>DRAFT_SITE_*</code> variables.</p> <h3 id="config-files">Config files</h3> <p>For defaults you would otherwise repeat, draft reads a project <code>draft.toml</code> in the working directory and a user <code>~/.config/draft/config.toml</code> (honouring <code>XDG_CONFIG_HOME</code>). They set the same settings as the flags — <code>engine</code>, <code>extract-engine</code>, <code>write-engine</code>, <code>edit-engine</code>, <code>reader</code>, <code>model</code>, the Ollama models, <code>out</code>, <code>sources-dir</code>, <code>style</code>, and the <code>c2pa-cert</code> / <code>c2pa-key</code> / <code>c2pa-alg</code> signing keys.</p> <p>Precedence is <strong>flags &gt; environment &gt; project file &gt; user file &gt; built-in default</strong>, so adding a config file never changes what an existing command already does. <code>DRAFT_CONFIG</code> names an explicit file; <code>DRAFT_NO_CONFIG</code> disables the layer. The parser is a dependency-free flat <code>key = value</code> reader — no new module.</p> <pre tabindex="0" class="highlight language-toml"><code class="language-toml" data-lang="toml"><span class="text plain"># draft.toml
 engine = &quot;claude&quot;
 reader = &quot;docling&quot;
 out    = &quot;~/Drafts&quot;
-</span></code></pre>
-<h2 id="troubleshooting">Troubleshooting</h2>
-<div class="callout callout-warning">
-<span class="callout-label">No text in the PDF</span>
-A scanned PDF has no text layer, so extraction returns nothing and the run
-fails. Use a source with selectable text, or convert it with OCR first. Native
-OCR is on the <a href="/roadmap/">roadmap</a>.
-</div>
-<p><strong>No backend found.</strong> Run <code>draft --doctor</code>. Log into one supported agent CLI, or
-install Ollama and start it for offline runs. You need exactly one.</p>
-<p><strong>A thin ledger.</strong> A source with few checkable claims yields a short draft by
-design. draft never pads; a short draft means the paper offered little the gate
-could verify.</p>
-<p><strong>Offline model not pulled.</strong> <code>--engine ollama</code> needs the model downloaded
-beforehand and the Ollama server running. <code>draft --doctor</code> reports whether it is
-reachable.</p>
-<p><strong>A run failed partway.</strong> The verified ledger is left on disk. Re-run with
-<code>--resume</code> to skip straight to writing rather than re-paying for extraction.</p>
-<h2 id="next-steps">Next steps</h2>
-<ul>
-<li><a href="/grounding/">How grounding works</a> — the nine-check gate, in detail.</li>
-<li><a href="/examples/">Examples</a> — a sentence, its source span, and the attribution that binds them.</li>
-<li><a href="/compliance/">Provenance &amp; compliance</a> — a real set you can download and verify.</li>
-<li><a href="/library/">Go packages</a> — every capability as an importable Go package.</li>
-<li><a href="/roadmap/">Roadmap</a> — what draft does not yet do.</li>
-</ul>
-</div>
-    </div>
-    <aside class="doc-toc" aria-labelledby="toc-title">
-      <p class="toc-title" id="toc-title">On this page</p>
-      <nav aria-label="On this page"><ol class="toc-list"><li><a href="#overview">Overview</a></li><li><a href="#install">Install</a></li><li><a href="#quickstart">Quickstart</a></li><li><a href="#the-run-phase-by-phase">The run, phase by phase</a></li><li><a href="#choosing-an-engine">Choosing an engine</a></li><li><a href="#readers">Readers</a></li><li><a href="#command-reference">Command reference</a></li><li><a href="#the-article-set">The article set</a></li><li><a href="#provenance-and-verification">Provenance and verification</a></li><li><a href="#house-style">House style</a></li><li><a href="#configuration-and-environment">Configuration and environment</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#next-steps">Next steps</a></li></ol></nav>
-    </aside>
-  </div>
-  
-</article>
-
-    </main>
-
-    <footer class="site-footer">
-  <div class="container">
-
-    <div class="footer-cols">
-      <div>
-        <h2>Product</h2>
-        <ul>
-          <li><a href="/grounding/">How grounding works</a></li>
-          <li><a href="/features/">Features</a></li>
-          <li><a href="/library/">Go packages</a></li>
-          <li><a href="/documentation/">Documentation</a></li>
-          <li><a href="/comparisons/">Comparisons</a></li>
-          <li><a href="/roadmap/">Roadmap</a></li>
-          <li><a href="/changelog/">Changelog</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Source</h2>
-        <ul>
-          <li><a href="https://github.com/sebastienrousseau/draft" rel="noopener noreferrer">draft on GitHub</a></li>
-          <li><a href="https://pkg.go.dev/github.com/sebastienrousseau/draft" rel="noopener noreferrer">API reference on pkg.go.dev</a></li>
-          <li><a href="https://github.com/sebastienrousseau/draft/releases" rel="noopener noreferrer">Releases</a></li>
-          <li><a href="/examples/">Examples</a></li>
-          <li><a href="/benchmarks/">Benchmarks</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>About</h2>
-        <ul>
-          <li><a href="/about/">About draft</a></li>
-          <li><a href="/security/">Security &amp; supply chain</a></li>
-          <li><a href="/compliance/">Provenance &amp; compliance</a></li>
-          <li><a href="/contributing/">Contributing</a></li>
-          <li><a href="/contact/">Contact</a></li>
-          <li><a href="/faqs/">FAQ</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Feeds</h2>
-        <ul>
-          <li><a href="/rss.xml">RSS</a></li>
-          <li><a href="/atom.xml">Atom</a></li>
-          <li><a href="/feed.json">JSON Feed</a></li>
-          <li><a href="/sitemap.xml">Sitemap</a></li>
-          <li><a href="/accessibility/">Accessibility</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="footer-assurance">
-      <p><strong>Grounded by construction.</strong> Every sentence rests on a
-      claim whose quote appears verbatim in the source, and every number in the
-      claim appears in that quote. The model arranges facts; it never sources
-      them.</p>
-      <p><strong>No API key, no network required.</strong> Online, draft writes
-      through the AI coding-agent CLI you already have. Offline, it falls back to
-      a local model. Your sources never leave your machine.</p>
-      <p><strong>Open source, permissively licensed.</strong> Apache-2.0 or MIT,
-      at your option, with no account or licence server.</p>
-    </div>
-
-    <div class="footer-legal">
-      <span>&copy; 2026 <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>. draft, released under Apache-2.0 or MIT.</span>
-      <span>draft is an independent open-source project. <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a>.</span>
-      <span>WCAG 2.2 verified on every deploy.</span>
-    </div>
-
-  </div>
-</footer>
-
-
-    <script src="/main.57615199.js" integrity="sha384-HnrIch758Y6AfdQD2kqzA6GR0dP4QHWZ8shH7+HzWShbmYPYgVdjoiyGQOa4D9vQ" crossorigin="anonymous" defer></script>
-  
+</span></code></pre> <h2 id="troubleshooting">Troubleshooting</h2> <div class="callout callout-warning"> <span class="callout-label">No text in the PDF</span> A scanned PDF has no text layer, so extraction returns nothing and the run fails. Use a source with selectable text, or convert it with OCR first. Native OCR is on the <a href="/roadmap/">roadmap</a>. </div> <p><strong>No backend found.</strong> Run <code>draft --doctor</code>. Log into one supported agent CLI, or install Ollama and start it for offline runs. You need exactly one.</p> <p><strong>A thin ledger.</strong> A source with few checkable claims yields a short draft by design. draft never pads; a short draft means the paper offered little the gate could verify.</p> <p><strong>Offline model not pulled.</strong> <code>--engine ollama</code> needs the model downloaded beforehand and the Ollama server running. <code>draft --doctor</code> reports whether it is reachable.</p> <p><strong>A run failed partway.</strong> The verified ledger is left on disk. Re-run with <code>--resume</code> to skip straight to writing rather than re-paying for extraction.</p> <h2 id="next-steps">Next steps</h2> <ul> <li><a href="/grounding/">How grounding works</a> — the nine-check gate, in detail.</li> <li><a href="/examples/">Examples</a> — a sentence, its source span, and the attribution that binds them.</li> <li><a href="/compliance/">Provenance &amp; compliance</a> — a real set you can download and verify.</li> <li><a href="/library/">Go packages</a> — every capability as an importable Go package.</li> <li><a href="/roadmap/">Roadmap</a> — what draft does not yet do.</li> </ul> </div> <aside class="doc-toc" aria-labelledby="toc-title"> <p class="toc-title" id="toc-title">On this page</p> <nav aria-label="On this page"><ol class="toc-list"><li><a href="#overview">Overview</a></li><li><a href="#install">Install</a></li><li><a href="#quickstart">Quickstart</a></li><li><a href="#the-run-phase-by-phase">The run, phase by phase</a></li><li><a href="#choosing-an-engine">Choosing an engine</a></li><li><a href="#readers">Readers</a></li><li><a href="#command-reference">Command reference</a></li><li><a href="#the-article-set">The article set</a></li><li><a href="#provenance-and-verification">Provenance and verification</a></li><li><a href="#house-style">House style</a></li><li><a href="#configuration-and-environment">Configuration and environment</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#next-steps">Next steps</a></li></ol></nav> </aside> </div> </article> </main> <footer class="site-footer"> <div class="container"> <div class="footer-cols"> <div> <h2>Product</h2> <ul> <li><a href="/grounding/">How grounding works</a></li> <li><a href="/features/">Features</a></li> <li><a href="/library/">Go packages</a></li> <li><a href="/documentation/">Documentation</a></li> <li><a href="/comparisons/">Comparisons</a></li> <li><a href="/roadmap/">Roadmap</a></li> <li><a href="/changelog/">Changelog</a></li> </ul> </div> <div> <h2>Source</h2> <ul> <li><a href="https://github.com/sebastienrousseau/draft" rel="noopener noreferrer">draft on GitHub</a></li> <li><a href="https://pkg.go.dev/github.com/sebastienrousseau/draft" rel="noopener noreferrer">API reference on pkg.go.dev</a></li> <li><a href="https://github.com/sebastienrousseau/draft/releases" rel="noopener noreferrer">Releases</a></li> <li><a href="/examples/">Examples</a></li> <li><a href="/benchmarks/">Benchmarks</a></li> </ul> </div> <div> <h2>About</h2> <ul> <li><a href="/about/">About draft</a></li> <li><a href="/security/">Security &amp; supply chain</a></li> <li><a href="/compliance/">Provenance &amp; compliance</a></li> <li><a href="/contributing/">Contributing</a></li> <li><a href="/contact/">Contact</a></li> <li><a href="/faqs/">FAQ</a></li> </ul> </div> <div> <h2>Feeds</h2> <ul> <li><a href="/rss.xml">RSS</a></li> <li><a href="/atom.xml">Atom</a></li> <li><a href="/feed.json">JSON Feed</a></li> <li><a href="/sitemap.xml">Sitemap</a></li> <li><a href="/accessibility/">Accessibility</a></li> </ul> </div> </div> <div class="footer-assurance"> <p><strong>Grounded by construction.</strong> Every sentence rests on a claim whose quote appears verbatim in the source, and every number in the claim appears in that quote. The model arranges facts; it never sources them.</p> <p><strong>No API key, no network required.</strong> Online, draft writes through the AI coding-agent CLI you already have. Offline, it falls back to a local model. Your sources never leave your machine.</p> <p><strong>Open source, permissively licensed.</strong> Apache-2.0 or MIT, at your option, with no account or licence server.</p> </div> <div class="footer-legal"> <span>&copy; 2026 <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>. draft, released under Apache-2.0 or MIT.</span> <span>draft is an independent open-source project. <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a>.</span> <span>WCAG 2.2 verified on every deploy.</span> </div> </div> </footer> <script src="/main.567b5e32.js" defer integrity="sha384-3CYCm6lvqmBqwpDWdjUrGl86C9MlJqnRTPWjTwgUWHamxtkdcjDgyOiUH4lkAJbt" crossorigin="anonymous"></script> 
 <!-- SSG Search Widget -->
 <div id="ssg-search-widget">
-<link rel="stylesheet" href="/_csp/ab0ff800df72e7d4.css" integrity="sha384-5/lyYdum7VUqasmpxZRYN9CrkRVxSizBemRDvsbiNqMKv2LpzAGqYf1RVnJOlg3X" crossorigin="anonymous">
+
 <!-- Search trigger button -->
 <button id="ssg-search-btn" type="button" aria-label="Search">
 <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -917,5 +165,4 @@ reachable.</p>
 </div>
 <script src="/_csp/61bc2fae7f71ccad.js" integrity="sha384-0oRzEmXgr9FJ6ttOmzhFx2dsSPgkO2fWLDzcLRT0sq5M9fYUce/wBPOMY7XmqkLT" crossorigin="anonymous"></script>
 </div>
-</body>
-</html>
+</body> </html> 

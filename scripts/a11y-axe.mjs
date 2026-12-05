@@ -49,11 +49,12 @@ function chromePath() {
 }
 
 function pages() {
-  const out = execSync(`find ${JSON.stringify(docsDir)} -name index.html`)
-    .toString()
-    .trim()
-    .split("\n")
-    .filter(Boolean);
+  // Walk the tree in-process: no shell, so a docsDir argument is never
+  // interpreted as a command.
+  const out = fs
+    .readdirSync(docsDir, { recursive: true })
+    .filter((f) => path.basename(f) === "index.html")
+    .map((f) => path.join(docsDir, f));
   return out.map(
     (f) =>
       baseUrl +

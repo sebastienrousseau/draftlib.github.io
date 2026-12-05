@@ -1,6 +1,6 @@
 {
-  "feed_url": "http://127.0.0.1:8000/feed.json",
-  "home_page_url": "http://127.0.0.1:8000/",
+  "feed_url": "https://draftlib.com/feed.json",
+  "home_page_url": "https://draftlib.com/",
   "items": [
     {
       "authors": [
@@ -11,11 +11,11 @@
       "content_html": "The page you asked for does not exist. Find your way back to the draft documentation.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/404/",
+      "id": "https://draftlib.com/404/",
       "language": "en-GB",
       "tags": [],
       "title": "Page not found — draft",
-      "url": "http://127.0.0.1:8000/404/"
+      "url": "https://draftlib.com/404/"
     },
     {
       "authors": [
@@ -26,11 +26,11 @@
       "content_html": "draft is built by Sebastien Rousseau. It turns research papers into grounded, publication-ready Markdown.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/about/",
+      "id": "https://draftlib.com/about/",
       "language": "en-GB",
       "tags": [],
       "title": "About — draft",
-      "url": "http://127.0.0.1:8000/about/"
+      "url": "https://draftlib.com/about/"
     },
     {
       "authors": [
@@ -41,11 +41,11 @@
       "content_html": "How the draft website is built and tested for accessibility.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/accessibility/",
+      "id": "https://draftlib.com/accessibility/",
       "language": "en-GB",
       "tags": [],
       "title": "Accessibility — draft",
-      "url": "http://127.0.0.1:8000/accessibility/"
+      "url": "https://draftlib.com/accessibility/"
     },
     {
       "authors": [
@@ -56,11 +56,11 @@
       "content_html": "How draft turns a paper into a grounded article: read and section, extract and verify, write, then attribute and sign.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/architecture/",
+      "id": "https://draftlib.com/architecture/",
       "language": "en-GB",
       "tags": [],
       "title": "Architecture — draft",
-      "url": "http://127.0.0.1:8000/architecture/"
+      "url": "https://draftlib.com/architecture/"
     },
     {
       "authors": [
@@ -71,11 +71,11 @@
       "content_html": "Measured numbers: a 62-page paper read in about 110 ms, a 10 MB binary, and the drop-rate reduction the claim gate delivers, with the methodology to reproduce them.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/benchmarks/",
+      "id": "https://draftlib.com/benchmarks/",
       "language": "en-GB",
       "tags": [],
       "title": "Benchmarks — draft",
-      "url": "http://127.0.0.1:8000/benchmarks/"
+      "url": "https://draftlib.com/benchmarks/"
     },
     {
       "authors": [
@@ -86,11 +86,11 @@
       "content_html": "Release notes for the draft CLI.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/changelog/",
+      "id": "https://draftlib.com/changelog/",
       "language": "en-GB",
       "tags": [],
       "title": "Changelog — draft",
-      "url": "http://127.0.0.1:8000/changelog/"
+      "url": "https://draftlib.com/changelog/"
     },
     {
       "authors": [
@@ -101,11 +101,11 @@
       "content_html": "How draft compares to RAG pipelines, to asking an LLM to summarise a paper, and to research-summary tools. An honest, criteria-based look.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/comparisons/",
+      "id": "https://draftlib.com/comparisons/",
       "language": "en-GB",
       "tags": [],
       "title": "Comparisons — draft",
-      "url": "http://127.0.0.1:8000/comparisons/"
+      "url": "https://draftlib.com/comparisons/"
     },
     {
       "authors": [
@@ -116,11 +116,11 @@
       "content_html": "draft ships C2PA content credentials and per-sentence attribution with every article, so AI-assisted work carries machine-readable provenance by default — the direction regulators are moving.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/compliance/",
+      "id": "https://draftlib.com/compliance/",
       "language": "en-GB",
       "tags": [],
       "title": "Provenance & compliance — draft",
-      "url": "http://127.0.0.1:8000/compliance/"
+      "url": "https://draftlib.com/compliance/"
     },
     {
       "authors": [
@@ -131,11 +131,11 @@
       "content_html": "Get in touch about draft: issues, questions and contributions.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/contact/",
+      "id": "https://draftlib.com/contact/",
       "language": "en-GB",
       "tags": [],
       "title": "Contact — draft",
-      "url": "http://127.0.0.1:8000/contact/"
+      "url": "https://draftlib.com/contact/"
     },
     {
       "authors": [
@@ -146,11 +146,11 @@
       "content_html": "How to contribute to draft, the open-source Go CLI.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/contributing/",
+      "id": "https://draftlib.com/contributing/",
       "language": "en-GB",
       "tags": [],
       "title": "Contributing — draft",
-      "url": "http://127.0.0.1:8000/contributing/"
+      "url": "https://draftlib.com/contributing/"
     },
     {
       "authors": [
@@ -161,11 +161,11 @@
       "content_html": "Install draft, run your first paper-to-post in a minute, understand the four-phase run, and read the full command-line reference — with real terminal output at every step.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/documentation/",
+      "id": "https://draftlib.com/documentation/",
       "language": "en-GB",
       "tags": [],
       "title": "Documentation — draft",
-      "url": "http://127.0.0.1:8000/documentation/"
+      "url": "https://draftlib.com/documentation/"
     },
     {
       "authors": [
@@ -176,11 +176,11 @@
       "content_html": "End-to-end examples: a research paper in, a grounded article out, with attribution and a C2PA manifest you can verify.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/examples/",
+      "id": "https://draftlib.com/examples/",
       "language": "en-GB",
       "tags": [],
       "title": "Examples — draft",
-      "url": "http://127.0.0.1:8000/examples/"
+      "url": "https://draftlib.com/examples/"
     },
     {
       "authors": [
@@ -191,11 +191,11 @@
       "content_html": "Common questions about draft: how grounding works, which agent CLIs it uses, offline mode, provenance and licensing.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/faqs/",
+      "id": "https://draftlib.com/faqs/",
       "language": "en-GB",
       "tags": [],
       "title": "FAQ — draft",
-      "url": "http://127.0.0.1:8000/faqs/"
+      "url": "https://draftlib.com/faqs/"
     },
     {
       "authors": [
@@ -206,11 +206,11 @@
       "content_html": "Grounded by construction, keyless, offline-capable and provable. Every capability draft ships, and how it proves each one.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/features/",
+      "id": "https://draftlib.com/features/",
       "language": "en-GB",
       "tags": [],
       "title": "Features — draft",
-      "url": "http://127.0.0.1:8000/features/"
+      "url": "https://draftlib.com/features/"
     },
     {
       "authors": [
@@ -221,11 +221,11 @@
       "content_html": "From zero to a grounded article: install draft, check your machine, and run your first paper.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/getting-started/",
+      "id": "https://draftlib.com/getting-started/",
       "language": "en-GB",
       "tags": [],
       "title": "Getting started — draft",
-      "url": "http://127.0.0.1:8000/getting-started/"
+      "url": "https://draftlib.com/getting-started/"
     },
     {
       "authors": [
@@ -236,11 +236,11 @@
       "content_html": "A claim survives only if its quote appears verbatim in the source and every number in it appears in that quote. Here is the whole gate.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/grounding/",
+      "id": "https://draftlib.com/grounding/",
       "language": "en-GB",
       "tags": [],
       "title": "How grounding works — draft",
-      "url": "http://127.0.0.1:8000/grounding/"
+      "url": "https://draftlib.com/grounding/"
     },
     {
       "authors": [
@@ -251,11 +251,11 @@
       "content_html": "draft is a command-line tool first, but every capability is an importable Go package.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/library/",
+      "id": "https://draftlib.com/library/",
       "language": "en-GB",
       "tags": [],
       "title": "Go packages — draft",
-      "url": "http://127.0.0.1:8000/library/"
+      "url": "https://draftlib.com/library/"
     },
     {
       "authors": [
@@ -266,11 +266,11 @@
       "content_html": "The draft website is a static site built with the Shokunin static site generator.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/made-with-ssg/",
+      "id": "https://draftlib.com/made-with-ssg/",
       "language": "en-GB",
       "tags": [],
       "title": "Made with SSG — draft",
-      "url": "http://127.0.0.1:8000/made-with-ssg/"
+      "url": "https://draftlib.com/made-with-ssg/"
     },
     {
       "authors": [
@@ -281,11 +281,11 @@
       "content_html": "You are offline. This page is served from the cache.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/offline/",
+      "id": "https://draftlib.com/offline/",
       "language": "en-GB",
       "tags": [],
       "title": "Offline — draft",
-      "url": "http://127.0.0.1:8000/offline/"
+      "url": "https://draftlib.com/offline/"
     },
     {
       "authors": [
@@ -296,11 +296,11 @@
       "content_html": "The draft website uses no tracking cookies and no analytics. The CLI runs on your machine.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/privacy/",
+      "id": "https://draftlib.com/privacy/",
       "language": "en-GB",
       "tags": [],
       "title": "Privacy — draft",
-      "url": "http://127.0.0.1:8000/privacy/"
+      "url": "https://draftlib.com/privacy/"
     },
     {
       "authors": [
@@ -311,11 +311,11 @@
       "content_html": "What draft does not yet do, and the sequence for closing those gaps: table and figure extraction, LaTeX and math, OCR for scanned PDFs, and more input formats.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/roadmap/",
+      "id": "https://draftlib.com/roadmap/",
       "language": "en-GB",
       "tags": [],
       "title": "Roadmap — draft",
-      "url": "http://127.0.0.1:8000/roadmap/"
+      "url": "https://draftlib.com/roadmap/"
     },
     {
       "authors": [
@@ -326,11 +326,11 @@
       "content_html": "draft's security posture: local-first, no API keys, signed releases and provenance you can verify.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/security/",
+      "id": "https://draftlib.com/security/",
       "language": "en-GB",
       "tags": [],
       "title": "Security — draft",
-      "url": "http://127.0.0.1:8000/security/"
+      "url": "https://draftlib.com/security/"
     },
     {
       "authors": [
@@ -341,11 +341,11 @@
       "content_html": "draft is free and open source under the MIT or Apache-2.0 licence.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/terms/",
+      "id": "https://draftlib.com/terms/",
       "language": "en-GB",
       "tags": [],
       "title": "Terms — draft",
-      "url": "http://127.0.0.1:8000/terms/"
+      "url": "https://draftlib.com/terms/"
     },
     {
       "authors": [
@@ -356,14 +356,14 @@
       "content_html": "Thanks for getting in touch.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/thanks/",
+      "id": "https://draftlib.com/thanks/",
       "language": "en-GB",
       "tags": [],
       "title": "Thank you — draft",
-      "url": "http://127.0.0.1:8000/thanks/"
+      "url": "https://draftlib.com/thanks/"
     }
   ],
   "language": "en-GB",
-  "title": "MySsgSite",
+  "title": "draft",
   "version": "https://jsonfeed.org/version/1.1"
 }

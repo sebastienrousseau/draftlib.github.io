@@ -3197,6 +3197,9 @@ select::picker(select) {
     if (input) {
       input.addEventListener('input', () => {
         const query = input.value.trim().toLowerCase();
+        // Query and index text are data: escape before writing HTML.
+        const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g,
+          (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
         if (!query || !searchIndex || searchIndex.length === 0) {
           results.innerHTML = '<div class="search-empty">Type to search...</div>';
           return;
@@ -3208,14 +3211,14 @@ select::picker(select) {
         ).slice(0, 8);
 
         if (matches.length === 0) {
-          results.innerHTML = '<div class="search-empty">No results found for "' + query + '"</div>';
+          results.innerHTML = '<div class="search-empty">No results found for "' + esc(query) + '"</div>';
           return;
         }
 
         results.innerHTML = matches.map(item => `
-          <a class="search-item" href="${item.url}">
-            <div class="search-item-title">${item.title}</div>
-            <div class="search-item-desc">${item.description || item.content || ''}</div>
+          <a class="search-item" href="${esc(item.url)}">
+            <div class="search-item-title">${esc(item.title)}</div>
+            <div class="search-item-desc">${esc(item.description || item.content || '')}</div>
           </a>
         `).join('');
       });

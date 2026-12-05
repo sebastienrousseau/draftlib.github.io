@@ -109,6 +109,13 @@
         navigator.platform || '';
       var apple = /mac|iphone|ipad|ipod/i.test(platform);
       shortcutHint.textContent = apple ? '\u2318K' : 'Ctrl K';
+      /* The generator labels the trigger aria-label="Search", which hides the
+         badge from its accessible name: axe reports label-content-name-mismatch
+         and speech users saying "click Ctrl K" reach nothing. Without the
+         label the name comes from the visible text ("Search Ctrl K"), and
+         aria-keyshortcuts states the real shortcut. */
+      searchTrigger.removeAttribute('aria-label');
+      searchTrigger.setAttribute('aria-keyshortcuts', apple ? 'Meta+K' : 'Control+K');
     }
 
     /* ---------------- theme toggle ---------------- */

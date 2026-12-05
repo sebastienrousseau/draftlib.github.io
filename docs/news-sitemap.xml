@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-  <loc>http://127.0.0.1:8000/404/</loc>
+  <loc>https://draftlib.com/404/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -13,7 +13,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/about/</loc>
+  <loc>https://draftlib.com/about/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -24,7 +24,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/accessibility/</loc>
+  <loc>https://draftlib.com/accessibility/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -35,7 +35,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/architecture/</loc>
+  <loc>https://draftlib.com/architecture/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -46,7 +46,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/benchmarks/</loc>
+  <loc>https://draftlib.com/benchmarks/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -57,7 +57,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/changelog/</loc>
+  <loc>https://draftlib.com/changelog/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -68,7 +68,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/comparisons/</loc>
+  <loc>https://draftlib.com/comparisons/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -79,7 +79,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/compliance/</loc>
+  <loc>https://draftlib.com/compliance/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -90,7 +90,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/contact/</loc>
+  <loc>https://draftlib.com/contact/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -101,7 +101,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/contributing/</loc>
+  <loc>https://draftlib.com/contributing/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -112,7 +112,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/documentation/</loc>
+  <loc>https://draftlib.com/documentation/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -123,7 +123,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/examples/</loc>
+  <loc>https://draftlib.com/examples/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -134,7 +134,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/faqs/</loc>
+  <loc>https://draftlib.com/faqs/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -145,7 +145,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/features/</loc>
+  <loc>https://draftlib.com/features/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -156,7 +156,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/getting-started/</loc>
+  <loc>https://draftlib.com/getting-started/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -167,7 +167,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/grounding/</loc>
+  <loc>https://draftlib.com/grounding/</loc>
   <news:news>
     <news:publication>
       <news:name>contact@draftlib.com (Sebastien Rousseau)</news:name>
@@ -178,7 +178,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/library/</loc>
+  <loc>https://draftlib.com/library/</loc>
   <news:news>
     <news:publication>
       <news:name>contact@draftlib.com (Sebastien Rousseau)</news:name>
@@ -189,7 +189,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/made-with-ssg/</loc>
+  <loc>https://draftlib.com/made-with-ssg/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -200,7 +200,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/offline/</loc>
+  <loc>https://draftlib.com/offline/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -211,7 +211,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/privacy/</loc>
+  <loc>https://draftlib.com/privacy/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -222,7 +222,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/roadmap/</loc>
+  <loc>https://draftlib.com/roadmap/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -233,7 +233,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/security/</loc>
+  <loc>https://draftlib.com/security/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -244,7 +244,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/terms/</loc>
+  <loc>https://draftlib.com/terms/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -255,7 +255,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/thanks/</loc>
+  <loc>https://draftlib.com/thanks/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>

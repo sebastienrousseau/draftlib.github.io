@@ -4,223 +4,223 @@
     <title>draft — From paper to post. Grounded.</title>
     <link>https://draftlib.com/</link>
     <description>Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.</description>
-    <atom:link href="http://127.0.0.1:8000/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://draftlib.com/rss.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <item>
       <title>About — draft</title>
-      <link>http://127.0.0.1:8000/about/</link>
+      <link>https://draftlib.com/about/</link>
       <description>draft is built by Sebastien Rousseau. It turns research papers into grounded, publication-ready Markdown.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/about/</guid>
+      <guid isPermaLink="true">https://draftlib.com/about/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Accessibility — draft</title>
-      <link>http://127.0.0.1:8000/accessibility/</link>
+      <link>https://draftlib.com/accessibility/</link>
       <description>How the draft website is built and tested for accessibility.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/accessibility/</guid>
+      <guid isPermaLink="true">https://draftlib.com/accessibility/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Architecture — draft</title>
-      <link>http://127.0.0.1:8000/architecture/</link>
+      <link>https://draftlib.com/architecture/</link>
       <description>How draft turns a paper into a grounded article: read and section, extract and verify, write, then attribute and sign.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/architecture/</guid>
+      <guid isPermaLink="true">https://draftlib.com/architecture/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Benchmarks — draft</title>
-      <link>http://127.0.0.1:8000/benchmarks/</link>
+      <link>https://draftlib.com/benchmarks/</link>
       <description>Measured numbers: a 62-page paper read in about 110 ms, a 10 MB binary, and the drop-rate reduction the claim gate delivers, with the methodology to reproduce them.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/benchmarks/</guid>
+      <guid isPermaLink="true">https://draftlib.com/benchmarks/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Changelog — draft</title>
-      <link>http://127.0.0.1:8000/changelog/</link>
+      <link>https://draftlib.com/changelog/</link>
       <description>Release notes for the draft CLI.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/changelog/</guid>
+      <guid isPermaLink="true">https://draftlib.com/changelog/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Comparisons — draft</title>
-      <link>http://127.0.0.1:8000/comparisons/</link>
+      <link>https://draftlib.com/comparisons/</link>
       <description>How draft compares to RAG pipelines, to asking an LLM to summarise a paper, and to research-summary tools. An honest, criteria-based look.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/comparisons/</guid>
+      <guid isPermaLink="true">https://draftlib.com/comparisons/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Contact — draft</title>
-      <link>http://127.0.0.1:8000/contact/</link>
+      <link>https://draftlib.com/contact/</link>
       <description>Get in touch about draft: issues, questions and contributions.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/contact/</guid>
+      <guid isPermaLink="true">https://draftlib.com/contact/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Contributing — draft</title>
-      <link>http://127.0.0.1:8000/contributing/</link>
+      <link>https://draftlib.com/contributing/</link>
       <description>How to contribute to draft, the open-source Go CLI.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/contributing/</guid>
+      <guid isPermaLink="true">https://draftlib.com/contributing/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Documentation — draft</title>
-      <link>http://127.0.0.1:8000/documentation/</link>
+      <link>https://draftlib.com/documentation/</link>
       <description>Install draft, run your first paper-to-post in a minute, understand the four-phase run, and read the full command-line reference — with real terminal output at every step.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/documentation/</guid>
+      <guid isPermaLink="true">https://draftlib.com/documentation/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Examples — draft</title>
-      <link>http://127.0.0.1:8000/examples/</link>
+      <link>https://draftlib.com/examples/</link>
       <description>End-to-end examples: a research paper in, a grounded article out, with attribution and a C2PA manifest you can verify.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/examples/</guid>
+      <guid isPermaLink="true">https://draftlib.com/examples/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>FAQ — draft</title>
-      <link>http://127.0.0.1:8000/faqs/</link>
+      <link>https://draftlib.com/faqs/</link>
       <description>Common questions about draft: how grounding works, which agent CLIs it uses, offline mode, provenance and licensing.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/faqs/</guid>
+      <guid isPermaLink="true">https://draftlib.com/faqs/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Features — draft</title>
-      <link>http://127.0.0.1:8000/features/</link>
+      <link>https://draftlib.com/features/</link>
       <description>Grounded by construction, keyless, offline-capable and provable. Every capability draft ships, and how it proves each one.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/features/</guid>
+      <guid isPermaLink="true">https://draftlib.com/features/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Getting started — draft</title>
-      <link>http://127.0.0.1:8000/getting-started/</link>
+      <link>https://draftlib.com/getting-started/</link>
       <description>From zero to a grounded article: install draft, check your machine, and run your first paper.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/getting-started/</guid>
+      <guid isPermaLink="true">https://draftlib.com/getting-started/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Go packages — draft</title>
-      <link>http://127.0.0.1:8000/library/</link>
+      <link>https://draftlib.com/library/</link>
       <description>draft is a command-line tool first, but every capability is an importable Go package.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/library/</guid>
+      <guid isPermaLink="true">https://draftlib.com/library/</guid>
       <pubDate></pubDate>
       <author>contact@draftlib.com (Sebastien Rousseau)</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>How grounding works — draft</title>
-      <link>http://127.0.0.1:8000/grounding/</link>
+      <link>https://draftlib.com/grounding/</link>
       <description>A claim survives only if its quote appears verbatim in the source and every number in it appears in that quote. Here is the whole gate.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/grounding/</guid>
+      <guid isPermaLink="true">https://draftlib.com/grounding/</guid>
       <pubDate></pubDate>
       <author>contact@draftlib.com (Sebastien Rousseau)</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Made with SSG — draft</title>
-      <link>http://127.0.0.1:8000/made-with-ssg/</link>
+      <link>https://draftlib.com/made-with-ssg/</link>
       <description>The draft website is a static site built with the Shokunin static site generator.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/made-with-ssg/</guid>
+      <guid isPermaLink="true">https://draftlib.com/made-with-ssg/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Offline — draft</title>
-      <link>http://127.0.0.1:8000/offline/</link>
+      <link>https://draftlib.com/offline/</link>
       <description>You are offline. This page is served from the cache.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/offline/</guid>
+      <guid isPermaLink="true">https://draftlib.com/offline/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Page not found — draft</title>
-      <link>http://127.0.0.1:8000/404/</link>
+      <link>https://draftlib.com/404/</link>
       <description>The page you asked for does not exist. Find your way back to the draft documentation.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/404/</guid>
+      <guid isPermaLink="true">https://draftlib.com/404/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Privacy — draft</title>
-      <link>http://127.0.0.1:8000/privacy/</link>
+      <link>https://draftlib.com/privacy/</link>
       <description>The draft website uses no tracking cookies and no analytics. The CLI runs on your machine.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/privacy/</guid>
+      <guid isPermaLink="true">https://draftlib.com/privacy/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Provenance & compliance — draft</title>
-      <link>http://127.0.0.1:8000/compliance/</link>
+      <link>https://draftlib.com/compliance/</link>
       <description>draft ships C2PA content credentials and per-sentence attribution with every article, so AI-assisted work carries machine-readable provenance by default — the direction regulators are moving.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/compliance/</guid>
+      <guid isPermaLink="true">https://draftlib.com/compliance/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Roadmap — draft</title>
-      <link>http://127.0.0.1:8000/roadmap/</link>
+      <link>https://draftlib.com/roadmap/</link>
       <description>What draft does not yet do, and the sequence for closing those gaps: table and figure extraction, LaTeX and math, OCR for scanned PDFs, and more input formats.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/roadmap/</guid>
+      <guid isPermaLink="true">https://draftlib.com/roadmap/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Security — draft</title>
-      <link>http://127.0.0.1:8000/security/</link>
+      <link>https://draftlib.com/security/</link>
       <description>draft&apos;s security posture: local-first, no API keys, signed releases and provenance you can verify.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/security/</guid>
+      <guid isPermaLink="true">https://draftlib.com/security/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Terms — draft</title>
-      <link>http://127.0.0.1:8000/terms/</link>
+      <link>https://draftlib.com/terms/</link>
       <description>draft is free and open source under the MIT or Apache-2.0 licence.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/terms/</guid>
+      <guid isPermaLink="true">https://draftlib.com/terms/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Thank you — draft</title>
-      <link>http://127.0.0.1:8000/thanks/</link>
+      <link>https://draftlib.com/thanks/</link>
       <description>Thanks for getting in touch.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/thanks/</guid>
+      <guid isPermaLink="true">https://draftlib.com/thanks/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
-      <enclosure url="http://127.0.0.1:8000/research-paper" type="image/jpeg" length="0"/>
+      <enclosure url="https://draftlib.com/research-paper" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

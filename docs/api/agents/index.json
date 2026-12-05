@@ -5,17 +5,17 @@
     "topics": 0
   },
   "links": {
-    "index": "http://127.0.0.1:8000/api/agents/index.json",
-    "person": "http://127.0.0.1:8000/api/agents/person.json",
-    "posts": "http://127.0.0.1:8000/api/agents/posts.json",
-    "topics": "http://127.0.0.1:8000/api/agents/topics.json"
+    "index": "https://draftlib.com/api/agents/index.json",
+    "person": "https://draftlib.com/api/agents/person.json",
+    "posts": "https://draftlib.com/api/agents/posts.json",
+    "topics": "https://draftlib.com/api/agents/topics.json"
   },
   "site": {
-    "description": "A site built with SSG",
+    "description": "Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.",
     "language": "en-GB",
-    "name": "MySsgSite",
-    "title": "",
-    "url": "http://127.0.0.1:8000"
+    "name": "draft",
+    "title": "draft — From paper to post. Grounded.",
+    "url": "https://draftlib.com"
   },
-  "version": "0.0.56"
+  "version": "0.0.77"
 }
