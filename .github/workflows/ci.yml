@@ -13,20 +13,27 @@ jobs:
     name: Build Docs
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: HTML validation (recommended + WCAG rules)
         run: npx --yes html-validate@10 "docs/**/*.html"
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
+
+      - name: ssg pin is the latest release and built docs/
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/check-ssg-pin.py
 
       - name: WCAG AAA contrast audit
         run: python3 audit/contrast.py
@@ -37,7 +44,7 @@ jobs:
       - name: Structure & self-hosting guardrails
         run: |
           fail=0
-          for f in $(find docs -name '*.html'); do
+          while IFS= read -r -d '' f; do
             n=$(grep -o '<h1' "$f" | wc -l)
             [ "$n" -eq 1 ] || { echo "::error file=$f::expected exactly one <h1>, found $n"; fail=1; }
             grep -q 'rel="canonical"' "$f" || { echo "::error file=$f::missing canonical"; fail=1; }
@@ -47,7 +54,7 @@ jobs:
             if grep -oE '(src|href)="https?://[^"]+\.(css|js|woff2?|png|jpg|jpeg|webp|gif)"' "$f" | grep -v 'cloudcdn.pro'; then
               echo "::error file=$f::external asset reference (site must be self-hosted or from trusted cdn)"; fail=1
             fi
-          done
+          done < <(find docs -name '*.html' -print0)
           if [ "$fail" -eq 0 ]; then echo "All structure & self-hosting guardrails passed."; fi
           exit $fail
 
