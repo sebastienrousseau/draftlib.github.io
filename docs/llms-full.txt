@@ -1,5 +1,5 @@
-# MySsgSite
+# draft
 
-> A site built with SSG
+> Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.
 
 Language: en-GB

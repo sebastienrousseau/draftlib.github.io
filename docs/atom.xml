@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>MySsgSite</title>
-  <link href="http://127.0.0.1:8000/atom.xml" rel="self" type="application/atom+xml"/>
-  <link href="http://127.0.0.1:8000"/>
-  <id>http://127.0.0.1:8000</id>
+  <title>draft</title>
+  <link href="https://draftlib.com/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://draftlib.com"/>
+  <id>https://draftlib.com</id>
   <updated></updated>
   <entry>
     <title>Page not found — draft</title>
-    <link href="http://127.0.0.1:8000/404/"/>
-    <id>http://127.0.0.1:8000/404/</id>
+    <link href="https://draftlib.com/404/"/>
+    <id>https://draftlib.com/404/</id>
     <updated></updated>
     <published></published>
     <summary>The page you asked for does not exist. Find your way back to the draft documentation.</summary>
@@ -16,8 +16,8 @@
   </entry>
   <entry>
     <title>About — draft</title>
-    <link href="http://127.0.0.1:8000/about/"/>
-    <id>http://127.0.0.1:8000/about/</id>
+    <link href="https://draftlib.com/about/"/>
+    <id>https://draftlib.com/about/</id>
     <updated></updated>
     <published></published>
     <summary>draft is built by Sebastien Rousseau. It turns research papers into grounded, publication-ready Markdown.</summary>
@@ -25,8 +25,8 @@
   </entry>
   <entry>
     <title>Accessibility — draft</title>
-    <link href="http://127.0.0.1:8000/accessibility/"/>
-    <id>http://127.0.0.1:8000/accessibility/</id>
+    <link href="https://draftlib.com/accessibility/"/>
+    <id>https://draftlib.com/accessibility/</id>
     <updated></updated>
     <published></published>
     <summary>How the draft website is built and tested for accessibility.</summary>
@@ -34,8 +34,8 @@
   </entry>
   <entry>
     <title>Architecture — draft</title>
-    <link href="http://127.0.0.1:8000/architecture/"/>
-    <id>http://127.0.0.1:8000/architecture/</id>
+    <link href="https://draftlib.com/architecture/"/>
+    <id>https://draftlib.com/architecture/</id>
     <updated></updated>
     <published></published>
     <summary>How draft turns a paper into a grounded article: read and section, extract and verify, write, then attribute and sign.</summary>
@@ -43,8 +43,8 @@
   </entry>
   <entry>
     <title>Benchmarks — draft</title>
-    <link href="http://127.0.0.1:8000/benchmarks/"/>
-    <id>http://127.0.0.1:8000/benchmarks/</id>
+    <link href="https://draftlib.com/benchmarks/"/>
+    <id>https://draftlib.com/benchmarks/</id>
     <updated></updated>
     <published></published>
     <summary>Measured numbers: a 62-page paper read in about 110 ms, a 10 MB binary, and the drop-rate reduction the claim gate delivers, with the methodology to reproduce them.</summary>
@@ -52,8 +52,8 @@
   </entry>
   <entry>
     <title>Changelog — draft</title>
-    <link href="http://127.0.0.1:8000/changelog/"/>
-    <id>http://127.0.0.1:8000/changelog/</id>
+    <link href="https://draftlib.com/changelog/"/>
+    <id>https://draftlib.com/changelog/</id>
     <updated></updated>
     <published></published>
     <summary>Release notes for the draft CLI.</summary>
@@ -61,8 +61,8 @@
   </entry>
   <entry>
     <title>Comparisons — draft</title>
-    <link href="http://127.0.0.1:8000/comparisons/"/>
-    <id>http://127.0.0.1:8000/comparisons/</id>
+    <link href="https://draftlib.com/comparisons/"/>
+    <id>https://draftlib.com/comparisons/</id>
     <updated></updated>
     <published></published>
     <summary>How draft compares to RAG pipelines, to asking an LLM to summarise a paper, and to research-summary tools. An honest, criteria-based look.</summary>
@@ -70,8 +70,8 @@
   </entry>
   <entry>
     <title>Provenance &amp; compliance — draft</title>
-    <link href="http://127.0.0.1:8000/compliance/"/>
-    <id>http://127.0.0.1:8000/compliance/</id>
+    <link href="https://draftlib.com/compliance/"/>
+    <id>https://draftlib.com/compliance/</id>
     <updated></updated>
     <published></published>
     <summary>draft ships C2PA content credentials and per-sentence attribution with every article, so AI-assisted work carries machine-readable provenance by default — the direction regulators are moving.</summary>
@@ -79,8 +79,8 @@
   </entry>
   <entry>
     <title>Contact — draft</title>
-    <link href="http://127.0.0.1:8000/contact/"/>
-    <id>http://127.0.0.1:8000/contact/</id>
+    <link href="https://draftlib.com/contact/"/>
+    <id>https://draftlib.com/contact/</id>
     <updated></updated>
     <published></published>
     <summary>Get in touch about draft: issues, questions and contributions.</summary>
@@ -88,8 +88,8 @@
   </entry>
   <entry>
     <title>Contributing — draft</title>
-    <link href="http://127.0.0.1:8000/contributing/"/>
-    <id>http://127.0.0.1:8000/contributing/</id>
+    <link href="https://draftlib.com/contributing/"/>
+    <id>https://draftlib.com/contributing/</id>
     <updated></updated>
     <published></published>
     <summary>How to contribute to draft, the open-source Go CLI.</summary>
@@ -97,8 +97,8 @@
   </entry>
   <entry>
     <title>Documentation — draft</title>
-    <link href="http://127.0.0.1:8000/documentation/"/>
-    <id>http://127.0.0.1:8000/documentation/</id>
+    <link href="https://draftlib.com/documentation/"/>
+    <id>https://draftlib.com/documentation/</id>
     <updated></updated>
     <published></published>
     <summary>Install draft, run your first paper-to-post in a minute, understand the four-phase run, and read the full command-line reference — with real terminal output at every step.</summary>
@@ -106,8 +106,8 @@
   </entry>
   <entry>
     <title>Examples — draft</title>
-    <link href="http://127.0.0.1:8000/examples/"/>
-    <id>http://127.0.0.1:8000/examples/</id>
+    <link href="https://draftlib.com/examples/"/>
+    <id>https://draftlib.com/examples/</id>
     <updated></updated>
     <published></published>
     <summary>End-to-end examples: a research paper in, a grounded article out, with attribution and a C2PA manifest you can verify.</summary>
@@ -115,8 +115,8 @@
   </entry>
   <entry>
     <title>FAQ — draft</title>
-    <link href="http://127.0.0.1:8000/faqs/"/>
-    <id>http://127.0.0.1:8000/faqs/</id>
+    <link href="https://draftlib.com/faqs/"/>
+    <id>https://draftlib.com/faqs/</id>
     <updated></updated>
     <published></published>
     <summary>Common questions about draft: how grounding works, which agent CLIs it uses, offline mode, provenance and licensing.</summary>
@@ -124,8 +124,8 @@
   </entry>
   <entry>
     <title>Features — draft</title>
-    <link href="http://127.0.0.1:8000/features/"/>
-    <id>http://127.0.0.1:8000/features/</id>
+    <link href="https://draftlib.com/features/"/>
+    <id>https://draftlib.com/features/</id>
     <updated></updated>
     <published></published>
     <summary>Grounded by construction, keyless, offline-capable and provable. Every capability draft ships, and how it proves each one.</summary>
@@ -133,8 +133,8 @@
   </entry>
   <entry>
     <title>Getting started — draft</title>
-    <link href="http://127.0.0.1:8000/getting-started/"/>
-    <id>http://127.0.0.1:8000/getting-started/</id>
+    <link href="https://draftlib.com/getting-started/"/>
+    <id>https://draftlib.com/getting-started/</id>
     <updated></updated>
     <published></published>
     <summary>From zero to a grounded article: install draft, check your machine, and run your first paper.</summary>
@@ -142,8 +142,8 @@
   </entry>
   <entry>
     <title>How grounding works — draft</title>
-    <link href="http://127.0.0.1:8000/grounding/"/>
-    <id>http://127.0.0.1:8000/grounding/</id>
+    <link href="https://draftlib.com/grounding/"/>
+    <id>https://draftlib.com/grounding/</id>
     <updated></updated>
     <published></published>
     <summary>A claim survives only if its quote appears verbatim in the source and every number in it appears in that quote. Here is the whole gate.</summary>
@@ -151,8 +151,8 @@
   </entry>
   <entry>
     <title>Go packages — draft</title>
-    <link href="http://127.0.0.1:8000/library/"/>
-    <id>http://127.0.0.1:8000/library/</id>
+    <link href="https://draftlib.com/library/"/>
+    <id>https://draftlib.com/library/</id>
     <updated></updated>
     <published></published>
     <summary>draft is a command-line tool first, but every capability is an importable Go package.</summary>
@@ -160,8 +160,8 @@
   </entry>
   <entry>
     <title>Made with SSG — draft</title>
-    <link href="http://127.0.0.1:8000/made-with-ssg/"/>
-    <id>http://127.0.0.1:8000/made-with-ssg/</id>
+    <link href="https://draftlib.com/made-with-ssg/"/>
+    <id>https://draftlib.com/made-with-ssg/</id>
     <updated></updated>
     <published></published>
     <summary>The draft website is a static site built with the Shokunin static site generator.</summary>
@@ -169,8 +169,8 @@
   </entry>
   <entry>
     <title>Offline — draft</title>
-    <link href="http://127.0.0.1:8000/offline/"/>
-    <id>http://127.0.0.1:8000/offline/</id>
+    <link href="https://draftlib.com/offline/"/>
+    <id>https://draftlib.com/offline/</id>
     <updated></updated>
     <published></published>
     <summary>You are offline. This page is served from the cache.</summary>
@@ -178,8 +178,8 @@
   </entry>
   <entry>
     <title>Privacy — draft</title>
-    <link href="http://127.0.0.1:8000/privacy/"/>
-    <id>http://127.0.0.1:8000/privacy/</id>
+    <link href="https://draftlib.com/privacy/"/>
+    <id>https://draftlib.com/privacy/</id>
     <updated></updated>
     <published></published>
     <summary>The draft website uses no tracking cookies and no analytics. The CLI runs on your machine.</summary>
@@ -187,8 +187,8 @@
   </entry>
   <entry>
     <title>Roadmap — draft</title>
-    <link href="http://127.0.0.1:8000/roadmap/"/>
-    <id>http://127.0.0.1:8000/roadmap/</id>
+    <link href="https://draftlib.com/roadmap/"/>
+    <id>https://draftlib.com/roadmap/</id>
     <updated></updated>
     <published></published>
     <summary>What draft does not yet do, and the sequence for closing those gaps: table and figure extraction, LaTeX and math, OCR for scanned PDFs, and more input formats.</summary>
@@ -196,8 +196,8 @@
   </entry>
   <entry>
     <title>Security — draft</title>
-    <link href="http://127.0.0.1:8000/security/"/>
-    <id>http://127.0.0.1:8000/security/</id>
+    <link href="https://draftlib.com/security/"/>
+    <id>https://draftlib.com/security/</id>
     <updated></updated>
     <published></published>
     <summary>draft&apos;s security posture: local-first, no API keys, signed releases and provenance you can verify.</summary>
@@ -205,8 +205,8 @@
   </entry>
   <entry>
     <title>Terms — draft</title>
-    <link href="http://127.0.0.1:8000/terms/"/>
-    <id>http://127.0.0.1:8000/terms/</id>
+    <link href="https://draftlib.com/terms/"/>
+    <id>https://draftlib.com/terms/</id>
     <updated></updated>
     <published></published>
     <summary>draft is free and open source under the MIT or Apache-2.0 licence.</summary>
@@ -214,8 +214,8 @@
   </entry>
   <entry>
     <title>Thank you — draft</title>
-    <link href="http://127.0.0.1:8000/thanks/"/>
-    <id>http://127.0.0.1:8000/thanks/</id>
+    <link href="https://draftlib.com/thanks/"/>
+    <id>https://draftlib.com/thanks/</id>
     <updated></updated>
     <published></published>
     <summary>Thanks for getting in touch.</summary>
