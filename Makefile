@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Semantic Version: v0.0.1
+# Semantic Version: v0.0.2
 .PHONY: all build audit test contrast validate compress prune clean help
 
 all: build
@@ -13,7 +13,7 @@ help:
 	@echo "  make clean      - Remove build artifacts and temporary files"
 
 build:
-	@command -v ssg >/dev/null 2>&1 || { echo "ssg required: cargo install ssg --version 0.0.56 --locked"; exit 1; }
+	@command -v ssg >/dev/null 2>&1 || { echo "ssg required: mise install (ssg is pinned in mise.toml)"; exit 1; }
 	rm -rf public
 	ssg build --content _posts --template _layouts --output public
 	python3 scripts/minify-css.py public/site.css _layouts/styles.css _layouts/brand.css
