@@ -24,4 +24,4 @@ This website is generated with the
 styles are compiled to a single stylesheet at build time.
 
 The result is plain HTML and CSS with no client-side framework, no tracking and
-no runtime — served straight from GitHub Pages.
+no runtime — served as static files from Cloudflare's edge.
