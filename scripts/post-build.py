@@ -16,15 +16,19 @@ def post_build():
         else:
             shutil.copy2(s, d)
 
+    # The sitemap lists each page at its canonical URL (the directory, as
+    # the pages' rel=canonical says), and leaves out pages that are not
+    # meant to be found by search: the 404, offline and thanks pages.
+    not_indexed = {"404", "offline", "thanks"}
     all_pages = set()
     for root, dirs, files in os.walk(output_dir):
-        for f in files:
-            if f.endswith(".html"):
-                rel_path = os.path.relpath(os.path.join(root, f), output_dir)
-                if rel_path == "index.html":
-                    all_pages.add(f"{base_url}/")
-                else:
-                    all_pages.add(f"{base_url}/{rel_path}")
+        if "index.html" not in files:
+            continue
+        rel_dir = os.path.relpath(root, output_dir)
+        if rel_dir == ".":
+            all_pages.add(f"{base_url}/")
+        elif rel_dir.split(os.sep)[0] not in not_indexed:
+            all_pages.add(f"{base_url}/{rel_dir.replace(os.sep, '/')}/")
 
     sitemap_xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for p in sorted(all_pages):

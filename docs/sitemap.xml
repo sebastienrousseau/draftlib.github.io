@@ -7,145 +7,127 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/404/index.html</loc>
+    <loc>https://draftlib.com/about/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/about/index.html</loc>
+    <loc>https://draftlib.com/accessibility/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/accessibility/index.html</loc>
+    <loc>https://draftlib.com/architecture/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/architecture/index.html</loc>
+    <loc>https://draftlib.com/benchmarks/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/benchmarks/index.html</loc>
+    <loc>https://draftlib.com/changelog/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/changelog/index.html</loc>
+    <loc>https://draftlib.com/comparisons/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/comparisons/index.html</loc>
+    <loc>https://draftlib.com/compliance/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/compliance/index.html</loc>
+    <loc>https://draftlib.com/contact/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/contact/index.html</loc>
+    <loc>https://draftlib.com/contributing/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/contributing/index.html</loc>
+    <loc>https://draftlib.com/documentation/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/documentation/index.html</loc>
+    <loc>https://draftlib.com/examples/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/examples/index.html</loc>
+    <loc>https://draftlib.com/faqs/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/faqs/index.html</loc>
+    <loc>https://draftlib.com/features/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/features/index.html</loc>
+    <loc>https://draftlib.com/getting-started/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/getting-started/index.html</loc>
+    <loc>https://draftlib.com/grounding/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/grounding/index.html</loc>
+    <loc>https://draftlib.com/library/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/library/index.html</loc>
+    <loc>https://draftlib.com/made-with-ssg/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/made-with-ssg/index.html</loc>
+    <loc>https://draftlib.com/privacy/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/offline/index.html</loc>
+    <loc>https://draftlib.com/roadmap/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/privacy/index.html</loc>
+    <loc>https://draftlib.com/security/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://draftlib.com/roadmap/index.html</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://draftlib.com/security/index.html</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://draftlib.com/terms/index.html</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://draftlib.com/thanks/index.html</loc>
+    <loc>https://draftlib.com/terms/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
