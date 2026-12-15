@@ -21,9 +21,16 @@ jobs:
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
+          cache: npm
+
+      - name: Install locked tooling
+        run: npm ci --ignore-scripts
+
+      - name: Audit locked tooling
+        run: npm audit
 
       - name: HTML validation (recommended + WCAG rules)
-        run: npx --yes html-validate@10 "docs/**/*.html"
+        run: npm run check:html
 
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -60,18 +67,16 @@ jobs:
 
       - name: Accessibility (axe-core, rendered)
         run: |
-          npm install --no-save puppeteer-core@23 axe-core@4
           ( cd docs && python3 -m http.server 8099 >/tmp/httpd.log 2>&1 & )
           sleep 3
           CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium)"
           echo "Using Chrome at: $CHROME_PATH"
-          CHROME_PATH="$CHROME_PATH" node scripts/a11y-axe.mjs http://localhost:8099 docs
+          CHROME_PATH="$CHROME_PATH" npm run check:a11y -- http://localhost:8099 docs
 
       - name: Lighthouse (performance, best practices, SEO — measured)
         run: |
-          npm install --no-save lighthouse@12 chrome-launcher
           ( cd docs && python3 -m http.server 8099 >/tmp/httpd.log 2>&1 & )
           sleep 3
           CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium)"
           echo "Using Chrome at: $CHROME_PATH"
-          CHROME_PATH="$CHROME_PATH" node scripts/lighthouse-check.mjs http://localhost:8099
+          CHROME_PATH="$CHROME_PATH" npm run check:lighthouse -- http://localhost:8099

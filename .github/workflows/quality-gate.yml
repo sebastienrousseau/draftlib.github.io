@@ -1,4 +1,4 @@
-name: Quality Gate & WCAG AAA Compliance
+name: Repository hygiene
 
 on:
   push:
@@ -27,10 +27,13 @@ jobs:
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
+          cache: npm
 
-      - name: Install Audit Tooling
-        run: |
-          npm install -g pa11y-ci @lhci/cli
+      - name: Install locked tooling
+        run: npm ci --ignore-scripts
+
+      - name: Audit locked tooling
+        run: npm audit
 
       - name: Verify SSG Manifest Conformance
         run: |
