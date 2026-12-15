@@ -27,12 +27,13 @@ matter of prompt and luck, and it is checked after the fact, if at all.
 draft inverts the order. It verifies each claim **before** writing: a claim
 survives only if its quote appears verbatim in the source and every number in
 it appears in that quote. The writer receives that verified ledger and nothing
-else, and every sentence it produces is attributed back to a claim.
+else. Attribution records which output sentences match those claims;
+unattributed text remains visible for review.
 
 | Aspect | RAG pipeline | draft |
 | --- | --- | --- |
 | When is fidelity checked? | After generation, if at all | Before writing, as a gate |
-| What can the writer say? | Anything, grounded or not | Only what a verified claim supports |
+| What can the writer say? | Anything, grounded or not | Prompted from verified claims; semantic entailment still needs review |
 | Numbers | Model-generated | Cross-checked against the quote |
 | Output provenance | None by default | Per-sentence attribution + C2PA manifest |
 
@@ -42,8 +43,9 @@ A general chat model will produce a fluent summary, and it will occasionally
 invent a statistic, a citation or a result that reads perfectly and is simply
 false. There is no gate and no record of which sentence came from where.
 
-draft cannot write a sentence that no verified claim supports, and it ships an
-attribution file mapping every sentence to the source span that backs it. When
+draft checks quoted evidence before writing and ships an attribution file
+recording which sentences match verified claims. This cannot guarantee that
+every generated sentence follows from the source. When
 a source is thin, the draft is visibly short rather than confidently padded.
 
 ## draft vs. research-summary tools
@@ -51,7 +53,7 @@ a source is thin, the draft is visibly short rather than confidently padded.
 Tools such as NotebookLM, Elicit and SciSpace are strong at exploration:
 question-answering across a library, semantic search, and interactive reading.
 draft is not an exploration tool. It does one thing: turn a paper into a
-publication-ready article whose every sentence is grounded and checkable, with
+reviewable article with quote-checked claims and per-sentence attribution, with
 no account and no API key, and offline if you want.
 
 If you want to *interrogate* a corpus, reach for those. If you want to

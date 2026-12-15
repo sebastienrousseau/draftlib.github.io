@@ -37,9 +37,9 @@ PDF ──▶ Read & section ──▶ Extract & verify ──▶ Write ──�
    Online, that is whichever agent CLI you are logged into; offline, a local
    Ollama model. House-style rules are enforced on the result, not merely
    requested.
-4. **Attribute and sign.** Every sentence is mapped back to the claim that
-   backs it, and the set is written with a per-sentence attribution file and a
-   C2PA manifest a reader can check.
+4. **Validate and save.** Attribution records which sentences match verified
+   claims. The set includes a C2PA manifest; configured signing credentials
+   provide a separate signature and trust-chain check.
 
 ## The engine seam
 

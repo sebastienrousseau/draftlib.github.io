@@ -20,7 +20,7 @@ lead: "Grounded, keyless, provable. What draft does, and how it proves it."
 
 ## Grounded by construction
 
-A small local model will invent a plausible number. A cloud API will charge for it and want a network. draft takes neither risk: before a word is written, your sources are mined for claims, and a claim survives only if its quote appears verbatim in the source and every number in it appears in that quote.
+Models can invent plausible facts. Draft checks source traceability: before a word is written, your sources are mined for claims, and a claim survives only if its quote appears verbatim in the source and every number in it appears in that quote.
 
 ## What it does
 

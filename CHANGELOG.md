@@ -15,3 +15,9 @@ validation passes and the production deployment dry run succeeds. The upstream
 commit `087eae1`; the updated install introduces no additional warnings.
 Rendered accessibility and Lighthouse checks still require completion. No
 website deployment or publication was performed.
+
+- Correct universal grounding, unlimited provider usage and source-privacy
+  claims. Show all four readers and label illustrative terminal examples.
+- Refactor the post-build source into bounded functions, retain heading and
+  accessibility transformations, and stop inventing sitemap modification dates.
+  Seven contracts and exact executable-line coverage run in CI.

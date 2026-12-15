@@ -37,6 +37,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Post-build publication contracts and exact unit coverage
+        run: make post-cover
+
       - name: ssg pin is the latest release and built docs/
         env:
           GITHUB_TOKEN: ${{ github.token }}

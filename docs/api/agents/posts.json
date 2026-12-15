@@ -24,7 +24,7 @@
     "tags": [],
     "title": "Architecture — draft",
     "url": "https://draftlib.com/architecture/",
-    "wordCount": 262
+    "wordCount": 256
   },
   {
     "date": "2026-09-01",
@@ -51,7 +51,7 @@
     "tags": [],
     "title": "Comparisons — draft",
     "url": "https://draftlib.com/comparisons/",
-    "wordCount": 701
+    "wordCount": 708
   },
   {
     "date": "2026-09-01",
@@ -87,7 +87,7 @@
     "tags": [],
     "title": "Documentation — draft",
     "url": "https://draftlib.com/documentation/",
-    "wordCount": 2879
+    "wordCount": 2957
   },
   {
     "date": "2026-09-01",
@@ -96,7 +96,7 @@
     "tags": [],
     "title": "Examples — draft",
     "url": "https://draftlib.com/examples/",
-    "wordCount": 873
+    "wordCount": 897
   },
   {
     "date": "2026-09-01",
@@ -105,7 +105,7 @@
     "tags": [],
     "title": "FAQ — draft",
     "url": "https://draftlib.com/faqs/",
-    "wordCount": 703
+    "wordCount": 715
   },
   {
     "date": "2026-09-01",
@@ -114,7 +114,7 @@
     "tags": [],
     "title": "Features — draft",
     "url": "https://draftlib.com/features/",
-    "wordCount": 552
+    "wordCount": 537
   },
   {
     "date": "2026-09-01",
@@ -136,12 +136,12 @@
   },
   {
     "date": "2026-09-06",
-    "description": "Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.",
+    "description": "Turn research papers into reviewable Markdown with quote-checked claims, citation checks and provenance.",
     "locale": "en-GB",
     "tags": [],
     "title": "draft — From paper to post. Grounded.",
     "url": "https://draftlib.com/index.html",
-    "wordCount": 166
+    "wordCount": 160
   },
   {
     "date": "2026-07-30T08:00:00+00:00",

@@ -2,7 +2,7 @@
 name: "draft"
 short_name: "draft"
 title: "draft — From paper to post. Grounded."
-description: "Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check."
+description: "Turn research papers into reviewable Markdown with quote-checked claims, citation checks and provenance."
 author: "Sebastien Rousseau"
 date: "2026-09-06"
 language: "en-GB"
@@ -14,24 +14,25 @@ banner: "research-paper"
 banner_alt: "A printed research paper on a desk"
 eyebrow: "draft"
 headline: "From paper to post. Grounded."
-lead: "Research papers in, publication-ready Markdown out — every sentence tied to a quote-verified claim from the source. No API key. Works offline. Provenance a reader can check."
+lead: "Research papers in, reviewable Markdown out. Claims checked against source quotes, with citation checks and provenance."
 ---
 
 ## Why draft
 
-A small local model will invent a plausible number. A cloud API will charge you
-for the privilege and want a network. draft takes neither risk.
+Models can invent plausible facts. Draft checks quoted evidence and numbers
+before passing claims to the writer. These checks establish traceability, not
+semantic entailment or truth.
 
 Online, it writes through whichever AI coding-agent CLI you already have —
 Claude, Codex, Copilot, Cursor, Grok and more — using that tool's own logged-in
-session. No API key. No token budget. Offline, it falls back to a local model
-and stays there.
+session, subject to the provider’s usage limits. Installed Ollama models support
+local generation. `--offline` enforces the documented network restrictions on
+supported hosts.
 
-Either way, the model never gets to invent. Before a word is written, your
+Before writing, your
 sources are mined for claims, and a claim survives only if its quote appears
 verbatim in the source and every number in it appears in that quote. That
-verified ledger is the only factual substrate the writer is given. It arranges
-facts. It does not source them.
+verified ledger is the only factual substrate the writer is given. Review the article and its recorded limitations before publication.
 
 Point it at one paper or twenty. Each becomes its own draft, and every draft
 ships with a per-sentence attribution and a C2PA manifest so a reader can check

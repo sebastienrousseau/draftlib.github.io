@@ -1,12 +1,12 @@
 # draft
-> draft is a command-line tool that turns research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.
+> draft is a command-line tool that turns research papers into reviewable Markdown with quote-checked claims, citation checks and provenance. These checks establish traceability, not semantic truth.
 
 draft is the Go CLI at github.com/sebastienrousseau/draft. It is not a Rust library or a document-drafting engine; any older description of this domain as one is obsolete.
 
 ## What it does
 - Reads a PDF, mines each section for claims, and keeps a claim only if its quote appears verbatim in the source and every number in it appears in that quote.
-- Writes the article from that verified ledger using an agent CLI you are already logged into (Claude, Copilot, Codex, Cursor, Grok, Gemini), or a local Ollama model offline.
-- Ships per-sentence attribution and a C2PA manifest; `draft --verify` recomputes the digests.
+- Writes the article from that verified ledger using a supported, already authenticated agent CLI, subject to its usage limits, or an installed Ollama model locally.
+- Ships per-sentence attribution and a C2PA manifest; `draft --verify` recomputes available digests; optional configured signing provides a separate signature check. Missing optional source files cannot be rehashed.
 
 ## Install
 - Homebrew: `brew install --cask sebastienrousseau/tap/draft`

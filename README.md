@@ -7,7 +7,7 @@
 <h1 align="center">Draft</h1>
 
 <p align="center">
-  Next-generation content staging and editorial draft management framework for modern static site generators.
+  Website for the Draft research-writing and manuscript-checking CLI.
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 - [Features](#features) — core capabilities and performance highlights
 - [Technology Stack](#technology-stack) — SSG, Rust, and modern web standards
-- [Accessibility & Compliance](#accessibility--compliance) — 100% WCAG 2.1 AAA and Lighthouse scores
+- [Accessibility & Compliance](#accessibility--compliance) — automated accessibility checks and manual-review limits
 
 **Operational**
 
@@ -42,7 +42,7 @@
 
 ## Overview
 
-`draftlib.github.io` is engineered for speed, privacy, and accessibility. Built with **Static Site Generator (SSG)** and the **Skeletonic Design System**, it delivers lightning-fast static page generation, zero third-party tracking cookies, and responsive Apple Human Interface Guidelines (HIG) navigation.
+`draftlib.github.io` is engineered for speed, privacy, and accessibility. Built with **Static Site Generator (SSG)** and the **Skeletonic Design System**, it delivers static page generation, zero third-party tracking cookies, and responsive Apple Human Interface Guidelines (HIG) navigation.
 
 ---
 
@@ -85,7 +85,7 @@ preview from `feat/**` branches, and draftlib.com from `main`.
 - **Content Security Policy (CSP)**: Hardened security headers restricting unvetted origins while permitting high-performance execution.
 - **Full Client Search Engine**: Instant multi-term indexing and live modal search via `search-index.json`.
 - **System Theme Auto-Detection**: Instant switching between Light, Dark, and System modes with zero visual flash.
-- **100% WCAG AAA Compliance**: High contrast ratios, full keyboard navigation, ARIA landmarks, and semantic heading hierarchies.
+- **Accessibility checks**: Contrast checks, keyboard navigation, ARIA landmarks and semantic headings. Automated checks do not establish full WCAG conformance.
 
 ---
 
