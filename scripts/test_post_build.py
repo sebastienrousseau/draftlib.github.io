@@ -49,6 +49,16 @@ class PostBuildTests(unittest.TestCase):
         self.assertEqual(post.write_discovery("public", "docs", "https://draftlib.com"), 2)
         self.assertNotIn("/thanks/", Path("docs/sitemap.xml").read_text())
 
+    def test_placeholder_news_feeds_are_not_published(self):
+        for directory in [Path("public"), Path("public/sub")]:
+            (directory / "news-sitemap.xml").write_text("Unnamed Publication")
+        post.copy_output("public", "docs")
+        for directory in [Path("public"), Path("docs")]:
+            self.assertEqual(list(directory.rglob("news-sitemap.xml")), [])
+            self.assertTrue((directory / "sub/index.html").is_file())
+        post.copy_output("public", "docs")
+        self.assertEqual(list(Path("docs").rglob("news-sitemap.xml")), [])
+
     def test_manifest_colours_preserve_valid_values(self):
         post.fix_manifests("public", "docs")
         Path("public/manifest.json").write_text(

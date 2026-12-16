@@ -38,6 +38,10 @@ draft is the Go CLI at github.com/sebastienrousseau/draft. It is not a Rust libr
 
 
 def copy_output(output_dir, docs_dir):
+    # These documentation pages are not news articles. SSG's placeholder
+    # publications and generated dates must not reach the deployed tree.
+    for path in glob.glob(f"{output_dir}/**/news-sitemap.xml", recursive=True):
+        os.remove(path)
     if os.path.isdir(docs_dir):
         shutil.rmtree(docs_dir)
     os.makedirs(docs_dir, exist_ok=True)

@@ -78,19 +78,32 @@ jobs:
           wranglerVersion: ${{ env.WRANGLER_VERSION }}
           command: deploy --env=""
 
-      - name: Verify the live preview bytes and security headers
-        if: github.ref != 'refs/heads/main'
+      - name: Deploy production
+        if: github.ref == 'refs/heads/main'
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: ${{ env.WRANGLER_VERSION }}
+          command: deploy --env=production
+
+      - name: Verify the live deployment bytes and security headers
         env:
-          PREVIEW_URL: ${{ steps.preview.outputs.deployment-url }}
+          DEPLOYED_URL: ${{ github.ref == 'refs/heads/main' && 'https://draftlib.com' || steps.preview.outputs.deployment-url }}
+          DEPLOYMENT_TARGET: ${{ github.ref == 'refs/heads/main' && 'production' || 'preview' }}
         run: |
           python3 - <<'PY'
           import hashlib, json, os, re, urllib.error, urllib.parse, urllib.request
           from pathlib import Path
-          base = os.environ['PREVIEW_URL'].rstrip('/')
+          base = os.environ['DEPLOYED_URL'].rstrip('/')
           parsed = urllib.parse.urlsplit(base)
-          assert parsed.scheme == 'https' and parsed.hostname.endswith('.workers.dev'), base
+          assert parsed.scheme == 'https', base
+          if os.environ['DEPLOYMENT_TARGET'] == 'production':
+              assert parsed.hostname == 'draftlib.com', base
+          else:
+              assert parsed.hostname.endswith('.workers.dev'), base
           for route, source in [('/', 'index.html'), ('/llms.txt', 'llms.txt')]:
-              request = urllib.request.Request(base + route, headers={'User-Agent': 'Draft-Preview-Verification/0.0.3'})
+              request = urllib.request.Request(base + route, headers={'User-Agent': 'Draft-Site-Verification/0.0.3'})
               try:
                   with urllib.request.urlopen(request, timeout=30) as response:
                       body, headers = response.read(), response.headers
@@ -114,12 +127,3 @@ jobs:
                   assert headers.get('X-Content-Type-Options') == 'nosniff'
                   assert headers.get('Strict-Transport-Security'), 'missing HSTS'
           PY
-
-      - name: Deploy production
-        if: github.ref == 'refs/heads/main'
-        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          wranglerVersion: ${{ env.WRANGLER_VERSION }}
-          command: deploy --env=production
