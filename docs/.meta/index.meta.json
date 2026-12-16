@@ -3,12 +3,12 @@
   "banner": "research-paper",
   "banner_alt": "A printed research paper on a desk",
   "date": "2026-09-06",
-  "description": "Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.",
+  "description": "Turn research papers into reviewable Markdown with quote-checked claims, citation checks and provenance.",
   "eyebrow": "draft",
   "headline": "From paper to post. Grounded.",
   "language": "en-GB",
   "layout": "index",
-  "lead": "Research papers in, publication-ready Markdown out — every sentence tied to a quote-verified claim from the source. No API key. Works offline. Provenance a reader can check.",
+  "lead": "Research papers in, reviewable Markdown out. Claims checked against source quotes, with citation checks and provenance.",
   "name": "draft",
   "og_card": "home",
   "permalink": "https://draftlib.com/",
@@ -16,5 +16,5 @@
   "short_name": "draft",
   "software_app": true,
   "title": "draft — From paper to post. Grounded.",
-  "word_count": 166
+  "word_count": 160
 }

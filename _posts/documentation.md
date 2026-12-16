@@ -19,9 +19,13 @@ headline: "Documentation"
 lead: "Install draft, run your first paper in a minute, and read the full command-line reference — with real terminal output at every step."
 ---
 
-draft is a command-line tool that turns a research PDF into a publication-ready
-Markdown article where every sentence is grounded in a quote-verified claim from
-the source. This page takes you from a clean machine to a checked, published
+Terminal panels and the abbreviated JSON below are illustrative. Check the
+[release documentation](https://github.com/sebastienrousseau/draft#usage) and
+`draft --help` for the full current command contract.
+
+draft is a command-line tool that turns a research PDF into a reviewable
+Markdown article with a verified claim ledger and per-sentence attribution.
+Unattributed sentences and semantic correctness still require review. This page takes you from a clean machine to a checked, published
 article, then documents every flag, output and failure mode.
 
 New to the idea? Read [how grounding works](/grounding/) first — it explains the
@@ -29,7 +33,7 @@ gate that makes the output trustworthy. Ready to run it? Start below.
 
 ## Overview
 
-A run moves a paper through four phases. Only two of them call a model; the rest
+After source resolution, a run moves a paper through these phases. Only two of them call a model; the rest
 are deterministic Go.
 
 1. **Read and section.** The PDF is read to text and split into sections.
@@ -38,12 +42,12 @@ are deterministic Go.
    in it appears in that quote.
 3. **Write.** The verified ledger — and nothing else — is arranged into an
    article in your house style.
-4. **Attribute and sign.** Every sentence is mapped back to the claim behind it,
-   and a C2PA manifest is written beside the article.
+4. **Validate and save.** Attribution records which sentences match verified
+   claims. A C2PA manifest records digests; signing requires configured credentials.
 
 <div class="callout callout-note">
 <span class="callout-label">Before you start</span>
-draft never asks for an API key. Online, it drives an AI coding-agent CLI you
+The default session path needs no API key. Online, it drives an AI coding-agent CLI you
 are already logged into; offline, it uses a local model. Your PDF is read on
 your machine. See <a href="/compliance/">provenance &amp; compliance</a> for
 exactly what leaves it.
@@ -206,7 +210,7 @@ the ledger it was written from.
   <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft --verify …-final.md</span></div>
   <div class="terminal-screen" tabindex="0" role="group" aria-label="draft --verify output">
 <p class="tui-head">PROVENANCE</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>made by            draft 0.0.35</p>
+<p class="tui-phase tui-done"><span class="tui-marker">✓</span>made by            draft [installed version]</p>
 <p class="tui-phase tui-pending"><span class="tui-marker">·</span>written with       claude sonnet</p>
 <p class="tui-phase tui-done"><span class="tui-marker">✓</span>article            unchanged since it was written (64261b97…)</p>
 <p class="tui-phase tui-done"><span class="tui-marker">✓</span>claim ledger       matches the verified claims</p>
@@ -277,6 +281,8 @@ over to Ollama like any other backend.
 | --- | --- | --- |
 | `pdftotext` (default) | Most PDFs. A 62-page paper in about 110&nbsp;ms. | Fast |
 | `--reader docling` | Papers where tables and structure matter; reads PDF and DOCX on every platform. Mines table cells into claims. | Slower |
+| `--reader olmocr` | Vision OCR for scanned pages, tables and maths; requires an installed compatible model/server. | Model and hardware dependent |
+| `--reader auto` | Uses native PDF text and sends difficult pages to the configured OCR reader. | Depends on pages routed to OCR |
 
 PDF, Markdown, plain text and DOCX are all accepted, and so is **LaTeX
 (`.tex`)** — read directly with no external tool, keeping a formula as exact
@@ -307,7 +313,7 @@ own draft, processed as a queue.
 
 | Flag | Description |
 | --- | --- |
-| `--reader <name>` | `pdftotext` (default) or `docling` |
+| `--reader <name>` | `pdftotext` (default), `docling`, `olmocr` or `auto` |
 | `--style <file>` | JSON house-style file: word band, banned vocabulary, language variant |
 | `--strict-numbers` | Fail on a number found in no verified claim |
 | `--second-gate` | Opt-in semantic pass: drop verified claims a local model finds unsupported by their quote |

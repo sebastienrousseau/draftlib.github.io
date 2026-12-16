@@ -20,6 +20,5 @@ docs/.ssg-plugin-cache.json
 __pycache__/
 *.pyc
 node_modules/
-package-lock.json
 # wrangler dev and dry-run state
 .wrangler/

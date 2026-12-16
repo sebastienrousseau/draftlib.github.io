@@ -22,9 +22,6 @@ concurrency:
   group: cloudflare-${{ github.ref }}
   cancel-in-progress: false
 
-env:
-  WRANGLER_VERSION: "4.168.0"
-
 jobs:
   validate:
     if: github.event_name == 'pull_request'
@@ -36,10 +33,19 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install locked tooling
+        run: npm ci --ignore-scripts
+
       - name: Dry run (preview and production)
         run: |
-          npx --yes "wrangler@${WRANGLER_VERSION}" deploy --dry-run --env=""
-          npx --yes "wrangler@${WRANGLER_VERSION}" deploy --dry-run --env=production
+          npx --no-install wrangler deploy --dry-run --env=""
+          npx --no-install wrangler deploy --dry-run --env=production
 
   deploy:
     if: github.event_name != 'pull_request'
@@ -51,7 +57,19 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          package-manager-cache: false
+
+      - name: Install locked deployment tooling
+        run: |
+          npm ci --ignore-scripts
+          node -p "'WRANGLER_VERSION=' + require('./package.json').devDependencies.wrangler" >> "$GITHUB_ENV"
+
       - name: Deploy preview (workers.dev)
+        id: preview
         if: github.ref != 'refs/heads/main'
         uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
         with:
@@ -68,3 +86,44 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: ${{ env.WRANGLER_VERSION }}
           command: deploy --env=production
+
+      - name: Verify the live deployment bytes and security headers
+        env:
+          DEPLOYED_URL: ${{ github.ref == 'refs/heads/main' && 'https://draftlib.com' || steps.preview.outputs.deployment-url }}
+          DEPLOYMENT_TARGET: ${{ github.ref == 'refs/heads/main' && 'production' || 'preview' }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, urllib.error, urllib.parse, urllib.request
+          from pathlib import Path
+          base = os.environ['DEPLOYED_URL'].rstrip('/')
+          parsed = urllib.parse.urlsplit(base)
+          assert parsed.scheme == 'https', base
+          if os.environ['DEPLOYMENT_TARGET'] == 'production':
+              assert parsed.hostname == 'draftlib.com', base
+          else:
+              assert parsed.hostname.endswith('.workers.dev'), base
+          for route, source in [('/', 'index.html'), ('/llms.txt', 'llms.txt')]:
+              request = urllib.request.Request(base + route, headers={'User-Agent': 'Draft-Site-Verification/0.0.3'})
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      body, headers = response.read(), response.headers
+                      assert response.status == 200
+              except urllib.error.HTTPError as error:
+                  message = error.read(16384).decode('utf-8', errors='replace')
+                  title = re.search(r'<title[^>]*>([^<]*)</title>', message, re.I)
+                  code = re.search(r'(?:error code|Error)[ :]+(1[0-9]{3})', message)
+                  diagnostic = {'status': error.code, 'server': error.headers.get('Server'),
+                                'content_type': error.headers.get('Content-Type'),
+                                'cf_ray': error.headers.get('CF-Ray'),
+                                'title': title.group(1).strip() if title else None,
+                                'provider_error': code.group(1) if code else None}
+                  print(json.dumps(diagnostic))
+                  raise
+              expected = (Path('docs') / source).read_bytes()
+              assert body == expected, source + ' differs from the verified build'
+              print(route, hashlib.sha256(body).hexdigest())
+              if route == '/':
+                  assert headers.get('Content-Security-Policy'), 'missing CSP'
+                  assert headers.get('X-Content-Type-Options') == 'nosniff'
+                  assert headers.get('Strict-Transport-Security'), 'missing HSTS'
+          PY

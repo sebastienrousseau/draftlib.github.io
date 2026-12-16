@@ -24,14 +24,16 @@ lead: "What draft is, how it grounds every sentence, and how your data is handle
 Before a word is written, draft mines your sources for claims. A claim survives
 only if its quote appears verbatim in the source and every number in it appears
 in that quote. The writer is given that verified ledger and nothing else, so a
-sentence with no backing claim cannot be written. See
+sentence without a matching claim can be identified for review. The writer
+can still produce unsupported prose. See
 [how grounding works](/grounding/).
 
 ## How is this different from RAG, or from asking an LLM to summarise a paper?
 
 Retrieval hands a model source text and hopes it stays faithful. draft verifies
 each claim *before* writing and drops anything unverifiable, then attributes
-every sentence to the claim that backs it. The check is structural, not a prompt.
+sentences that match the ledger to their claims. These structural checks do
+not establish semantic entailment or truth.
 
 ## Which agent CLIs does it use, and does it need an API key?
 

@@ -1,6 +1,6 @@
 {
   "background_color": "#ffffff",
-  "description": "Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.",
+  "description": "Turn research papers into reviewable Markdown with quote-checked claims, citation checks and provenance.",
   "display": "standalone",
   "name": "draft",
   "orientation": "portrait-primary",

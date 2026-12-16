@@ -3,7 +3,7 @@
   <channel>
     <title>draft — From paper to post. Grounded.</title>
     <link>https://draftlib.com/</link>
-    <description>Turn research papers into publication-ready Markdown where every sentence is grounded in a quote-verified claim from the source. No API key. Works offline. Provenance you can check.</description>
+    <description>Turn research papers into reviewable Markdown with quote-checked claims, citation checks and provenance.</description>
     <atom:link href="https://draftlib.com/rss.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <item>

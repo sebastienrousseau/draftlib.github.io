@@ -18,6 +18,10 @@ headline: "Examples"
 lead: "See a paper become a grounded article — command, output, and the provenance you can check."
 ---
 
+Terminal panels and the abbreviated JSON below are illustrative. Check the
+[release documentation](https://github.com/sebastienrousseau/draft#usage) and
+`draft --help` for the full current command contract.
+
 ## See the gate work
 
 Grounding is easier to trust when you can see it. Here is one sentence draft
@@ -91,7 +95,7 @@ draft --verify 2026-07-29/final/2026-07-29-attention-routing-final.md
   <div class="terminal-bar" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">draft --verify</span></div>
   <div class="terminal-screen" tabindex="0" role="group" aria-label="draft --verify output for a signed article set">
 <p class="tui-head">PROVENANCE</p>
-<p class="tui-phase tui-done"><span class="tui-marker">✓</span>made by              draft 0.0.36</p>
+<p class="tui-phase tui-done"><span class="tui-marker">✓</span>made by              draft [installed version]</p>
 <p class="tui-phase"><span class="tui-marker">·</span>written with         claude sonnet</p>
 <p class="tui-phase tui-done"><span class="tui-marker">✓</span>article              unchanged since it was written (7254c2c8d463)</p>
 <p class="tui-phase tui-done"><span class="tui-marker">✓</span>claim ledger         matches the verified claims</p>
@@ -122,7 +126,7 @@ can consume it without the CLI. *Bring your own artifact, verify anywhere.*
 {
   "kind": "draft.verification-record/v1",
   "verified": true,
-  "generator": { "name": "draft", "version": "0.0.36" },
+  "generator": { "name": "draft", "version": "[installed version]" },
   "article": { "sha256": "7254c2c8d463106f…071254b6", "matches": true },
   "grounding": { "claims": 6, "sentences": 24, "attributed": 22, "ungrounded_number_sentences": 0 },
   "sources": [ { "path": "2603.23420.pdf", "found": true, "matches": true } ],
