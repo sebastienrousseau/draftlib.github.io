@@ -84,15 +84,28 @@ jobs:
           PREVIEW_URL: ${{ steps.preview.outputs.deployment-url }}
         run: |
           python3 - <<'PY'
-          import hashlib, os, urllib.parse, urllib.request
+          import hashlib, json, os, re, urllib.error, urllib.parse, urllib.request
           from pathlib import Path
           base = os.environ['PREVIEW_URL'].rstrip('/')
           parsed = urllib.parse.urlsplit(base)
           assert parsed.scheme == 'https' and parsed.hostname.endswith('.workers.dev'), base
           for route, source in [('/', 'index.html'), ('/llms.txt', 'llms.txt')]:
-              with urllib.request.urlopen(base + route, timeout=30) as response:
-                  body, headers = response.read(), response.headers
-                  assert response.status == 200
+              request = urllib.request.Request(base + route, headers={'User-Agent': 'Draft-Preview-Verification/0.0.3'})
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      body, headers = response.read(), response.headers
+                      assert response.status == 200
+              except urllib.error.HTTPError as error:
+                  message = error.read(16384).decode('utf-8', errors='replace')
+                  title = re.search(r'<title[^>]*>([^<]*)</title>', message, re.I)
+                  code = re.search(r'(?:error code|Error)[ :]+(1[0-9]{3})', message)
+                  diagnostic = {'status': error.code, 'server': error.headers.get('Server'),
+                                'content_type': error.headers.get('Content-Type'),
+                                'cf_ray': error.headers.get('CF-Ray'),
+                                'title': title.group(1).strip() if title else None,
+                                'provider_error': code.group(1) if code else None}
+                  print(json.dumps(diagnostic))
+                  raise
               expected = (Path('docs') / source).read_bytes()
               assert body == expected, source + ' differs from the verified build'
               print(route, hashlib.sha256(body).hexdigest())
