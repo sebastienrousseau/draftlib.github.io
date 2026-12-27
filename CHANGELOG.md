@@ -5,6 +5,8 @@
 - Explain that `draft --offline` writes a quoting digest since draft 0.0.61, why
   it does, how to ask for an article instead, and which local model it needs.
 - List `--offline` and `--skeleton` in the documentation's flag tables.
+- Give Cloudflare up to a minute to serve a new deployment before the deploy
+  check fails. It compared the pages at once and failed on the previous ones.
 
 ## [0.0.3] - 2026-12-16
 
