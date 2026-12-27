@@ -21,7 +21,7 @@ lead: "Install draft, run --doctor, and turn your first paper into a grounded ar
 ## 1. Install
 
 ```sh
-brew install --cask sebastienrousseau/tap/draft
+brew install --cask sebastienrousseau/tap/draftlib
 ```
 
 Or with the Go toolchain:

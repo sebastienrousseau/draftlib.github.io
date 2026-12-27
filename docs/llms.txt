@@ -9,7 +9,7 @@ draft is the Go CLI at github.com/sebastienrousseau/draft. It is not a Rust libr
 - Ships per-sentence attribution and a C2PA manifest; `draft --verify` recomputes available digests; optional configured signing provides a separate signature check. Missing optional source files cannot be rehashed.
 
 ## Install
-- Homebrew: `brew install --cask sebastienrousseau/tap/draft`
+- Homebrew: `brew install --cask sebastienrousseau/tap/draftlib`
 - Go: `go install github.com/sebastienrousseau/draft/cmd/draft@latest`
 
 ## Core resources

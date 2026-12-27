@@ -61,7 +61,7 @@ with a Go toolchain.
 **Homebrew (macOS)**
 
 ```sh
-brew install --cask sebastienrousseau/tap/draft
+brew install --cask sebastienrousseau/tap/draftlib
 ```
 
 **Go toolchain (any platform)**

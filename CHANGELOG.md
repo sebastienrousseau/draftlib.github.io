@@ -7,6 +7,7 @@
 - List `--offline` and `--skeleton` in the documentation's flag tables.
 - Give Cloudflare up to a minute to serve a new deployment before the deploy
   check fails. It compared the pages at once and failed on the previous ones.
+- Give the Homebrew cask its new name, `draftlib`. The command is still `draft`.
 
 ## [0.0.3] - 2026-12-16
 
