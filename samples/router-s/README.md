@@ -19,7 +19,7 @@ yourself.
 
 ## Verify it yourself
 
-Install draft (`brew install --cask sebastienrousseau/tap/draft`), then from
+Install draft (`brew install --cask sebastienrousseau/tap/draftlib`), then from
 inside this folder:
 
 ```sh
