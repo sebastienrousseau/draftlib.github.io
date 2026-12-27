@@ -16,7 +16,7 @@ draft is the Go CLI at github.com/sebastienrousseau/draft. It is not a Rust libr
 
 ## What it does
 - Reads a PDF, mines each section for claims, and keeps a claim only if its quote appears verbatim in the source and every number in it appears in that quote.
-- Writes the article from that verified ledger using a supported, already authenticated agent CLI, subject to its usage limits, or an installed Ollama model locally.
+- Writes the article from that verified ledger using a supported, already authenticated agent CLI, subject to its usage limits, or an installed Ollama model locally. With `--offline` it writes a digest of the source's own sentences unless another shape is named.
 - Ships per-sentence attribution and a C2PA manifest; `draft --verify` recomputes available digests; optional configured signing provides a separate signature check. Missing optional source files cannot be rehashed.
 
 ## Install

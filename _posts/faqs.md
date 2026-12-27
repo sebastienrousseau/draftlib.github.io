@@ -67,7 +67,17 @@ servers and sends no telemetry.
 
 `--engine ollama` keeps the entire pipeline local. Reading, claim
 verification, house-style checks and provenance are all deterministic Go and
-never touch the network.
+never touch the network. `--offline` also enforces it, by refusing anything that
+needs a connection.
+
+## Why does `--offline` write a digest instead of an article?
+
+Because a small local model gets the sentences between the facts wrong, and no
+check catches that. In our tests on four papers, every article the default local
+model wrote held at least one false or overstated sentence. So since 0.0.61
+`--offline` quotes the source's own sentences, with their pages. Use
+`--offline --skeleton article` for an article; it is saved as needing review.
+See [the quoting digest](/documentation/#the-quoting-digest).
 
 ## What is the C2PA manifest, and what does `--verify` check?
 

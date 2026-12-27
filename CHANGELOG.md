@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.0.4] - Unreleased
+
+- Explain that `draft --offline` writes a quoting digest since draft 0.0.61, why
+  it does, how to ask for an article instead, and which local model it needs.
+- List `--offline` and `--skeleton` in the documentation's flag tables.
+
 ## [0.0.3] - 2026-12-16
 
 - Correct grounding, provider-limit and privacy claims, document all four
