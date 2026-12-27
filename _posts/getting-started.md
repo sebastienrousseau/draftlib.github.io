@@ -37,7 +37,8 @@ draft --doctor
 ```
 
 `--doctor` reports which agent CLIs you are logged into and whether Ollama is
-reachable for offline runs. You need one online engine **or** Ollama.
+reachable for offline runs. You need one online engine **or** Ollama. For
+offline runs, fetch the local model first with `ollama pull qwen3.5:4b`.
 
 ```text
   ok  claude                 session provider

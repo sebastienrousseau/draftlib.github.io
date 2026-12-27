@@ -172,10 +172,16 @@ draft --merge a.pdf b.pdf c.pdf
 ## Offline, on a plane
 
 ```sh
-draft --engine ollama "my-paper.pdf"
+draft --offline "my-paper.pdf"
 ```
 
-No network, no API key. The same gate runs; only the writer changes.
+No network, no API key. The same gate runs, and draft writes a
+[quoting digest](/documentation/#the-quoting-digest): the paper's own sentences
+with their pages. For an article instead, which is saved as needing review:
+
+```sh
+draft --offline --skeleton article "my-paper.pdf"
+```
 
 A complete, verifiable set from a real run — article, attribution, C2PA
 manifest and source — is on the [provenance & compliance](/compliance/)

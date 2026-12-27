@@ -262,6 +262,36 @@ with `--experimental`): `amp`, `crush`, `goose`, `qwen`, `gemini-acp`,
 an online call fails because you are offline, draft fails over to Ollama and
 stays there for the rest of the run.
 
+`--offline` goes further: it allows no network at all, only Ollama on this
+machine, and since 0.0.61 it writes a [quoting digest](#the-quoting-digest)
+instead of an article. The default local model is `qwen3.5:4b`; fetch it with
+`ollama pull qwen3.5:4b` while you still have a connection.
+
+### The quoting digest
+
+A digest prints what the source says in the source's own sentences, in quotation
+marks, each with its page. Around four to six quotations it adds a headline, key
+points and a table of restated figures.
+
+`--offline` writes one because a small local model also writes sentences that
+link the facts, and no check tells a false one from a true one. In three rounds
+of four papers, every article `qwen3.5:4b` wrote held at least one false or
+overstated sentence. The digest leaves those linking sentences out.
+
+| You run | You get |
+| --- | --- |
+| `draft --offline paper.pdf` | A quoting digest |
+| `draft --offline --skeleton article paper.pdf` | An article, marked as needing review |
+| `draft --engine ollama paper.pdf` | An article, marked as needing review |
+| `draft --skeleton digest paper.pdf` | A quoting digest, from any engine |
+
+The key points, headings and table are the model's shorter wording of single
+sentences. draft leaves out a line that drifts from its sentence in a way it can
+detect, but a wrong one can still pass, so read them against the source.
+
+What a local model writes is saved with `draft_review: "needs review"` in its
+frontmatter. Recording a review with `--attest` turns that into `"reviewed"`.
+
 <div class="callout callout-note">
 <span class="callout-label">No API key</span>
 A session backend uses that tool's own logged-in session — the same credentials
@@ -306,7 +336,8 @@ own draft, processed as a queue.
 | `--write-engine <m>` | Backend for writing (default: `--engine`) |
 | `--model <name>` | Session-provider model override (e.g. `opus`) |
 | `--experimental` | Let auto mode use experimental providers |
-| `--num-ctx <n>` | Ollama context window (default `8192`) |
+| `--offline` | No network: only Ollama on this machine. Writes a quoting digest unless `--skeleton` names another shape |
+| `--num-ctx <n>` | Least Ollama context (default `8192`); a call that needs more gets it |
 | `--num-predict <n>` | Ollama max output tokens (default `6000`) |
 
 ### Reading and grounding
@@ -326,9 +357,10 @@ own draft, processed as a queue.
 | --- | --- |
 | `--out <dir>` | Directory to write drafts into (default `~/Drop/Drafts`) |
 | `--sources-dir <dir>` | Directory bare filenames resolve against |
+| `--skeleton <name>` | Shape of the output: `article` (default; `digest` with `--offline`), `landscape`, `related-work`, `brief`, `explainer`, `digest`, or a `.json` file |
 | `--merge` | Combine all sources into one draft |
 | `--force-new` | Draft even if today's folder already has one |
-| `--resume` | Reuse a verified claim ledger from an earlier attempt |
+| `--resume` | Carry on from an earlier attempt: its verified ledger and finished writing steps |
 | `--review <draft.md>` | Enhance an existing draft with surgical edits |
 | `--frontmatter <file>` | Regenerate frontmatter and the final article |
 | `--verify <file>` | Check an article against its provenance, and exit |

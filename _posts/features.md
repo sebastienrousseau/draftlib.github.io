@@ -25,7 +25,7 @@ Models can invent plausible facts. Draft checks source traceability: before a wo
 ## What it does
 
 - **Any agent you already have.** Ten CLIs supported — Claude, Codex, Copilot, Cursor, Grok and more — driven headlessly through their own logged-in sessions. No API key. For a machine with no agent CLI, `--engine api:anthropic` (or `api:openai`) is an opt-in escape hatch that reads your own key from the environment — the keyless agent-session path stays the default and is never chosen for you.
-- **Works offline.** When a session call fails because you are on a plane, the chain advances to a local Ollama model and stays there.
+- **Works offline.** When a session call fails because you are on a plane, the chain advances to a local Ollama model and stays there. Ask for `--offline` and draft allows no network at all, and writes a [quoting digest](/documentation/#the-quoting-digest): the source's own sentences with their pages, instead of an article a small model could get wrong.
 - **Verbatim grounding.** Quote-checked claims, numeric cross-checks and metric-conversion detection. Unverifiable claims are dropped before writing.
 - **A semantic second gate, on request.** `--second-gate` adds an opt-in pass in which a local model judges whether each verified quote actually *supports* its claim, dropping the ones it does not. It is strictly additive — off by default, fail-open, and the verbatim gate stays primary — closing the one gap the verbatim gate is candid about: it checks wording, not meaning.
 - **Claims from tables, not just prose.** With `--reader docling` a table is preserved as Markdown, and draft mines each numeric cell into a grounded claim — a value with its row and column headers — verified against the source like any other.

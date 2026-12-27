@@ -35,8 +35,9 @@ PDF ──▶ Read & section ──▶ Extract & verify ──▶ Write ──�
    appears in that quote. This gate is the choke point of the whole design.
 3. **Write.** The verified ledger — and nothing else — is handed to the engine.
    Online, that is whichever agent CLI you are logged into; offline, a local
-   Ollama model. House-style rules are enforced on the result, not merely
-   requested.
+   Ollama model, which with `--offline` writes a
+   [quoting digest](/documentation/#the-quoting-digest) unless told otherwise.
+   House-style rules are enforced on the result, not merely requested.
 4. **Validate and save.** Attribution records which sentences match verified
    claims. The set includes a C2PA manifest; configured signing credentials
    provide a separate signature and trust-chain check.
