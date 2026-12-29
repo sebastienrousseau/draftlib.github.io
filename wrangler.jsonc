@@ -3,7 +3,7 @@
 // assets). The top level deploys a preview to workers.dev only; the
 // production environment also takes over draftlib.com.
 {
-  "name": "draftlib-preview",
+  "name": "draftlib-site-preview",
   "compatibility_date": "2026-11-30",
   "main": "worker/notFound.js",
   "assets": {
@@ -18,7 +18,7 @@
   "preview_urls": false,
   "env": {
     "production": {
-      "name": "draftlib",
+      "name": "draftlib-site",
       "workers_dev": false,
       "routes": [
         { "pattern": "draftlib.com/*", "zone_name": "draftlib.com" }

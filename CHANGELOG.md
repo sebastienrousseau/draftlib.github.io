@@ -9,6 +9,12 @@
   check fails. It compared the pages at once and failed on the previous ones.
 - Give the Homebrew cask its new name, `draftlib`. The command is still `draft`.
 
+### Changed
+
+- The Cloudflare Workers say what they are: `draftlib` is now `draftlib-site` and
+  `draftlib-preview` is now `draftlib-site-preview`. The route and the site are
+  unchanged.
+
 ## [0.0.3] - 2026-12-16
 
 - Correct grounding, provider-limit and privacy claims, document all four
