@@ -24,7 +24,7 @@ history, see:
 - [Releases on GitHub](https://github.com/sebastienrousseau/draft/releases)
 - [CHANGELOG.md](https://github.com/sebastienrousseau/draft/blob/main/CHANGELOG.md)
 
-The current release adds an Agent Client Protocol transport, a Docling reader
-(`--reader docling`), per-sentence attribution with a C2PA manifest, and the
-`--verify`, `--resume` and `--style` flags. Each capability is documented on
-the [features](/features/) and [documentation](/documentation/) pages.
+Draft 0.0.64 writes an accessible PDF beside every article, with a QR code that
+opens the original paper, and `draft check` finds more wrong references. Each
+capability is documented on the [features](/features/) and
+[documentation](/documentation/) pages.

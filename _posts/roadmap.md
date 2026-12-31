@@ -22,53 +22,49 @@ draft is deliberate about its limits. A tool that sells verifiability should be
 the first to say what it cannot yet verify. This page is the honest list, and
 the [FAQ](/faqs/) links here from every limitation it mentions.
 
-## Planned
+## What it does not do yet
 
-### Table and figure values
+### Figures
 
-Docling is already available as a reader (`--reader docling`), but tabular
-values do not yet become verifiable claims. The plan is to mine table cells as
-claims, with the row and column headers as the quote context, and to verify
-numbers against the cell. Figure captions are text and gate-compatible; chart
-values are a later step.
+No reader lets a claim quote a figure, and draft neither draws charts nor copies
+a paper's figures. A vision model's description of a picture is the model's own
+words and not the page's, so it is dropped. Charts drawn from checked numbers,
+and figures kept where their licence allows it, are planned and wait on a
+decision.
 
-### LaTeX and math
+### LaTeX output and journal styles
 
-Today, math around a claim can cause the surrounding text to be dropped. The
-first step is to preserve inline math as opaque tokens so neighbouring claims
-still verify; the second is to accept `.tex` source directly, where the math is
-exact text and verbatim matching is clean.
+An article comes as Markdown, PDF, HTML or DOCX. LaTeX in a venue's own style is
+planned and waits on the same decision.
 
-### OCR for scanned PDFs
+### A literature search by topic
 
-A scanned PDF has no text layer, so extraction returns nothing and the run
-fails. The plan is to detect this and fall back to OCR, surfacing OCR-derived
-claims as a distinct, flagged class rather than treating them as equal to
-verbatim ones, so the trust model is preserved rather than quietly diluted.
+draft reads the works a paper cites, and works that cite it (`--discover`). It
+does not search for a subject, so a relevant paper that neither side cites is not
+found.
 
-### More input and output formats
+### Papers in other languages
 
-`.docx` input already works today — built in on macOS via `textutil`, and on
-any platform with `--reader docling`. The remaining input gap is HTML, which
-reduces cleanly to text once the reader seam accepts it. For output beyond the
-current Markdown set, an HTML export is the likely next step; a `.docx` export
-is better left to a documented pandoc recipe.
+The verification gate is largely language-agnostic: UTF-8, normalisation and
+verbatim matching do not assume English. The house-style rules and the repair of
+sentence boundaries do.
 
-### Non-English papers
+### A quality score from outside
 
-The verification gate is largely language-agnostic — UTF-8, normalisation and
-verbatim matching do not assume English. The English-biased parts are the
-house-style rules and sentence-boundary repair. The plan is to make style rules
-locale-configurable with `--style` and to document current behaviour on
-non-English input.
+`draft check` has a published measurement. The articles have none that a person
+outside the project scored.
+
+## Done since this page was first written
+
+Table cells become claims with `--reader docling`. LaTeX source is read directly,
+and so are HTML and EPUB. Scans are read with `--reader docling` or
+`--reader olmocr`. Articles are written as PDF, HTML and DOCX.
 
 ## Not planned as the default
 
-A direct API-key mode (`--engine api:<provider>`) is possible as an escape
-hatch for users with no agent CLI, but keyless operation is the whole point, so
-it will never be the default story.
-
----
+A direct API-key mode (`--engine api:anthropic` or `api:openai`) exists for a
+machine with no agent CLI. Keyless operation is the whole point, so it is never
+chosen for you.
 
 Want something moved up the list? Open an issue on
 [GitHub](https://github.com/sebastienrousseau/draft/issues).
