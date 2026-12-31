@@ -24,7 +24,7 @@ before passing claims to the writer. These checks establish traceability, not
 semantic entailment or truth.
 
 Online, it writes through whichever AI coding-agent CLI you already have —
-Claude, Codex, Copilot, Cursor, Grok and more — using that tool's own logged-in
+Claude, Codex, Copilot or Antigravity — using that tool's own logged-in
 session, subject to the provider’s usage limits. Installed Ollama models support
 local generation. `--offline` enforces the documented network restrictions on
 supported hosts, and writes a [quoting digest](/documentation/#the-quoting-digest)

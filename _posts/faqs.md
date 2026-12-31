@@ -38,8 +38,8 @@ not establish semantic entailment or truth.
 ## Which agent CLIs does it use, and does it need an API key?
 
 No API key by default. In `auto` mode draft drives whichever supported agent CLI
-you are already logged into — Claude, Copilot, Codex, Cursor, Grok, Gemini and
-more — through that tool's own session. Offline, it uses a local Ollama model.
+you are already logged into — Claude, Copilot, Codex or Antigravity — through that
+tool's own session. Others, such as Cursor and Grok, need `--experimental`. Offline, it uses a local Ollama model.
 
 If you have no agent CLI at all, `--engine api:anthropic` (or `api:openai`) is
 an opt-in escape hatch that calls a hosted API directly with your own key from
@@ -100,13 +100,13 @@ strictly additive, and fail-open, so it can only tighten the ledger — see
 
 ## What inputs are supported?
 
-PDF, Markdown, plain text, DOCX and **LaTeX (`.tex`)** are all read directly.
+PDF, Markdown, plain text, HTML, EPUB, DOCX and **LaTeX (`.tex`)** are all read directly.
 `.docx` is built in on macOS via `textutil`, and works on any platform with
 `--reader docling`; `.tex` needs no external tool and keeps a formula as exact
 text. PDFs are read by `pdftotext` by default, or by `--reader docling` when
-tables and structure matter — which also **mines table cells into claims**. The
-one remaining input limit is a scanned PDF with no text layer; OCR is on the
-[roadmap](/roadmap/).
+tables and structure matter — which also **mines table cells into claims**. A
+scanned PDF has no text layer: read it with `--reader docling`, which falls back
+to OCR, or with `--reader olmocr` on a machine with 16 GB of memory or more.
 
 ## Does it work with non-English papers?
 

@@ -183,22 +183,24 @@ When it finishes, the summary line reports the result:
 
 ### 3. Inspect the article set
 
-Each run writes one article as a dated set: three files that stay in sync, plus
-two a reader can check.
+Each run writes one article as a dated set: three files that stay in sync, a PDF
+to read or print, and three that a reader can check.
 
 ```text
 ~/Drop/Drafts/2026-07-29/
 ├── source/2026-07-29-<slug>-body.md          # the article — edit this
 ├── yaml/2026-07-29-<slug>-frontmatter.yaml   # adjacent frontmatter
 ├── final/2026-07-29-<slug>-final.md          # combined, ready to publish
+├── final/2026-07-29-<slug>-final.pdf         # the same article, to read or print
 └── provenance/
     ├── 2026-07-29-<slug>-attribution.json    # which claim backs each sentence
-    └── 2026-07-29-<slug>-c2pa.json           # C2PA manifest
+    ├── 2026-07-29-<slug>-c2pa.json           # C2PA manifest
+    └── 2026-07-29-<slug>-run.jsonl           # the run: phases, engines, timings
 ```
 
-Edit the body, then regenerate the other two in place with
-`draft --frontmatter <body.md>`. Your curated fields are preserved; only missing
-ones are rebuilt. See [the article set](#the-article-set) for the rules.
+Edit the body, then regenerate the frontmatter and the combined Markdown in place
+with `draft --frontmatter <body.md>`. Your curated fields are preserved; only
+missing ones are rebuilt. The command names a PDF that the edit left behind. See [the article set](#the-article-set) for the rules.
 
 ### 4. Verify it
 
@@ -251,12 +253,13 @@ In `auto` mode draft walks a preference list and uses the first backend you are
 logged into. Force one with `--engine <name>`, or split the two model phases
 with `--extract-engine` and `--write-engine`.
 
-**Verified, used by auto mode:** `claude`, `copilot`, `codex`, `grok`, `agy`,
-`cursor-agent`.
+**Verified, used by auto mode:** `claude`, `copilot`, `codex`, `agy`. They run
+without tools. `claude-acp` is verified too, but keeps its own tools, and a turn
+that runs one fails.
 
-**Experimental** (invocation correct, output unverified; auto uses them only
-with `--experimental`): `amp`, `crush`, `goose`, `qwen`, `gemini-acp`,
-`codex-acp`.
+**Experimental** (output unverified, or tools not taken away; auto uses them only
+with `--experimental`): `cursor-agent`, `amp`, `crush`, `goose`, `grok`, `qwen`,
+`gemini-acp`, `codex-acp`.
 
 **Offline:** `--engine ollama` runs the whole pipeline against a local model. If
 an online call fails because you are offline, draft fails over to Ollama and
@@ -314,9 +317,16 @@ over to Ollama like any other backend.
 | `--reader olmocr` | Vision OCR for scanned pages, tables and maths; requires an installed compatible model/server. | Model and hardware dependent |
 | `--reader auto` | Uses native PDF text and sends difficult pages to the configured OCR reader. | Depends on pages routed to OCR |
 
-PDF, Markdown, plain text and DOCX are all accepted, and so is **LaTeX
-(`.tex`)** — read directly with no external tool, keeping a formula as exact
-text where `pdftotext` would scramble it.
+PDF, Markdown, plain text, HTML, EPUB, DOCX and **LaTeX (`.tex`)** are accepted.
+LaTeX is read directly with no external tool, keeping a formula as exact text
+where `pdftotext` would scramble it. A `.csv`, `.tsv` or `.json` results file
+grounds the numbers in an article. draft also downloads a source named by its
+arXiv number, its DOI when an open-access copy is known, or an `https` address:
+
+```sh
+draft 2604.05018
+draft --merge paper.pdf results.csv
+```
 
 ## Command reference
 
@@ -348,6 +358,9 @@ own draft, processed as a queue.
 | `--style <file>` | JSON house-style file: word band, banned vocabulary, language variant |
 | `--strict-numbers` | Fail on a number found in no verified claim |
 | `--second-gate` | Opt-in semantic pass: drop verified claims a local model finds unsupported by their quote |
+| `--resolve-refs` | Check cited references with arXiv, Crossref and OpenAlex, so the article can cite them |
+| `--check-citations` | Check that each cited work says what the citing claim says |
+| `--discover <n>` | Also read up to `n` works the source cites, or that cite it |
 | `--no-cache` | Re-extract instead of reusing cached claims |
 | `--clear-cache` | Delete every cached claim extraction and exit |
 
@@ -358,8 +371,8 @@ own draft, processed as a queue.
 | `--out <dir>` | Directory to write drafts into (default `~/Drop/Drafts`) |
 | `--sources-dir <dir>` | Directory bare filenames resolve against |
 | `--skeleton <name>` | Shape of the output: `article` (default; `digest` with `--offline`), `landscape`, `related-work`, `brief`, `explainer`, `digest`, or a `.json` file |
+| `--format <list>` | Files beside the Markdown: `pdf` (default), `html`, `docx`, or `none` |
 | `--merge` | Combine all sources into one draft |
-| `--force-new` | Draft even if today's folder already has one |
 | `--resume` | Carry on from an earlier attempt: its verified ledger and finished writing steps |
 | `--review <draft.md>` | Enhance an existing draft with surgical edits |
 | `--frontmatter <file>` | Regenerate frontmatter and the final article |
@@ -387,12 +400,31 @@ draft --merge notes.md paper.pdf        # combine into a single draft
 draft --engine ollama paper.pdf         # force the local model
 draft --review draft.md paper.pdf       # enhance an existing draft
 draft --frontmatter source/x-body.md    # regenerate the yaml + final set
+draft check paper.pdf                   # check a manuscript's references
 ```
+
+## Checking a manuscript
+
+`draft check` reads a manuscript that draft did not write (PDF, LaTeX, Markdown
+or DOCX) and looks up each entry of its reference list. It reports entries that
+exist nowhere, entries whose details belong to another work, citations without
+an entry, and retracted works.
+
+```sh
+draft check paper.pdf
+draft check --bib refs.bib --json paper.tex > report.json
+draft check --sarif paper.pdf > report.sarif
+```
+
+On 300 wrong references it had not seen, draft 0.0.64 reported 287, and it
+reported 7 of 150 right ones. Those were single references: reading a list out of
+a PDF can add faults of its own, so look at each finding before acting on it.
+[How it was measured](https://github.com/sebastienrousseau/draft/blob/main/docs/draftbench.md#references-not-seen-before).
 
 ## The article set
 
-**One article. Three files. Always in sync.** Plus two a reader can check. Edit
-the body, then run `draft --frontmatter <body.md>` to regenerate the frontmatter
+**One article. Three files. Always in sync.** Plus a PDF, and the provenance a
+reader can check. Edit the body, then run `draft --frontmatter <body.md>` to regenerate the frontmatter
 and combined document. Three rules make that safe to run at any time:
 
 1. **The filename is the article's identity.** Its date and slug drive every URL
@@ -402,8 +434,19 @@ and combined document. Three rules make that safe to run at any time:
 3. **Unchanged input is a no-op.** Reprocessing a set that has not changed
    rewrites every file byte for byte identically.
 
-The provenance pair is written once, by the run that produced the article, and
-is not regenerated — it describes the article the ledger was verified against.
+### The PDF
+
+Every new draft has a PDF beside its Markdown. It is A4, tagged for screen
+readers, with bookmarks and described links, and veraPDF finds no fault in it
+for PDF/UA-2 and PDF/A-4f. A program can check only part of accessibility, and
+nobody has read one with a screen reader yet. Where draft knows the source's
+address, a QR code at the end opens it. `--format html,docx` writes other
+formats, and `--format none` the Markdown alone.
+
+### What is not regenerated
+
+The provenance files are written once, by the run that produced the article, and
+are not regenerated: they describe the article the ledger was verified against.
 
 ## Provenance and verification
 
@@ -454,7 +497,8 @@ for the C2PA manifest is configured with the `DRAFT_SITE_*` variables.
 
 For defaults you would otherwise repeat, draft reads a project `draft.toml` in
 the working directory and a user `~/.config/draft/config.toml` (honouring
-`XDG_CONFIG_HOME`). They set the same settings as the flags — `engine`,
+`XDG_CONFIG_HOME`). A project file counts only after you trust it with
+`draft --trust-config`, since it can come with a folder somebody else made. They set the same settings as the flags — `engine`,
 `extract-engine`, `write-engine`, `edit-engine`, `reader`, `model`, the Ollama
 models, `out`, `sources-dir`, `style`, and the `c2pa-cert` / `c2pa-key` /
 `c2pa-alg` signing keys.
@@ -476,9 +520,9 @@ out    = "~/Drafts"
 
 <div class="callout callout-warning">
 <span class="callout-label">No text in the PDF</span>
-A scanned PDF has no text layer, so extraction returns nothing and the run
-fails. Use a source with selectable text, or convert it with OCR first. Native
-OCR is on the <a href="/roadmap/">roadmap</a>.
+A scanned PDF has no text layer, so the default reader stops and says so. Use
+<code>--reader docling</code>, which falls back to its own OCR, or
+<code>--reader olmocr</code> on a machine with at least 16&nbsp;GB of memory.
 </div>
 
 **No backend found.** Run `draft --doctor`. Log into one supported agent CLI, or

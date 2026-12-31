@@ -37,12 +37,15 @@ clean:
 	@rm -rf public docs dist .cache coverage *.log
 	@echo "Workspace cleaned."
 
-.PHONY: post-cover test
+.PHONY: post-cover test draft-version
+draft-version:
+	python3 scripts/check-draft-version.py
+
 post-cover:
 	rm -rf .cache/post-unit-coverage
 	python3 -m trace --count --missing --coverdir .cache/post-unit-coverage --module unittest discover -s scripts -p "test_*.py"
-	python3 -c 'from pathlib import Path; import re, sys; profiles = [Path(".cache/post-unit-coverage") / name for name in ["post-build.cover", "regression-test.cover"]]; lines = [line for profile in profiles for line in profile.read_text().splitlines()]; missing = [line for line in lines if line.startswith(">>>>>>")]; hits = sum(bool(re.match(r"^ *[1-9][0-9]*:", line)) for line in lines); print(f"post-build coverage: {hits} executed lines, {len(missing)} unexecuted lines"); print("\n".join(missing)); sys.exit(bool(missing) or hits == 0)'
+	python3 -c 'from pathlib import Path; import re, sys; profiles = [Path(".cache/post-unit-coverage") / name for name in ["post-build.cover", "regression-test.cover", "check-draft-version.cover"]]; lines = [line for profile in profiles for line in profile.read_text().splitlines()]; missing = [line for line in lines if line.startswith(">>>>>>")]; hits = sum(bool(re.match(r"^ *[1-9][0-9]*:", line)) for line in lines); print(f"post-build coverage: {hits} executed lines, {len(missing)} unexecuted lines"); print("\n".join(missing)); sys.exit(bool(missing) or hits == 0)'
 
-test: build audit post-cover
+test: build audit post-cover draft-version
 	npm audit
 	npm run check:html

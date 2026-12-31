@@ -158,7 +158,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-FJW28GwJSLZ+zpB55VFR1h4L2OLv5GIQZNhqy0h6xRw='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'sha256-48Mr2N7XALcYbL2sy6uKBV+iy/KY9yG0ONvOcvteq8A='; style-src 'self'; img-src 'self' https: data:; font-src 'self' https:; connect-src 'self'; frame-ancestors 'none'"
         }
       ],
       "source": "/faqs/"

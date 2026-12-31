@@ -1,6 +1,17 @@
 # Changelog
 
-## [0.0.4] - Unreleased
+## [0.0.6] - Unreleased
+
+- Describe draft 0.0.64: a PDF beside every article, `draft check` and what was
+  measured of it, sources by arXiv number or DOI, and results files.
+- Take from the roadmap what draft does already: table cells, LaTeX and HTML
+  sources, scanned PDFs, and output in HTML and DOCX. Name what it does not.
+- Correct two false statements: Cursor and Grok are experimental, not used by
+  `auto`, and a C2PA manifest is signed only with your own certificate.
+- Take `ws` 8.23.4, which fixes four advisories in a tool used only to deploy.
+- `make test` fails when the pages name an older draft than its latest release.
+
+## [0.0.4] - 2026-12-29
 
 - Explain that `draft --offline` writes a quoting digest since draft 0.0.61, why
   it does, how to ask for an article instead, and which local model it needs.

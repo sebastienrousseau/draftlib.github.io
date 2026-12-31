@@ -71,9 +71,11 @@ it, and saves a dated set:
 ├── source/2026-07-29-attention-routing-body.md
 ├── yaml/2026-07-29-attention-routing-frontmatter.yaml
 ├── final/2026-07-29-attention-routing-final.md
+├── final/2026-07-29-attention-routing-final.pdf
 └── provenance/
     ├── 2026-07-29-attention-routing-attribution.json
-    └── 2026-07-29-attention-routing-c2pa.json
+    ├── 2026-07-29-attention-routing-c2pa.json
+    └── 2026-07-29-attention-routing-run.jsonl
 ```
 
 The attribution file maps each sentence in the article to the claim, and the

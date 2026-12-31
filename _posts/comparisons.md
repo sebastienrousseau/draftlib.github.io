@@ -71,7 +71,7 @@ so check a product's own documentation before relying on a cell.
 | --- | --- | --- | --- | --- |
 | Fidelity check | Verbatim quote + numeric gate, before writing | Optional, after generation | None | Varies; usually citation links, not a verbatim gate |
 | Per-sentence provenance | Yes, as a file | Rarely | No | Citations/links, not sentence-level attribution files |
-| Signed content credentials (C2PA) | Yes, by default | No | No | Not typically |
+| Signed content credentials (C2PA) | Yes, with your own certificate; an unsigned manifest otherwise | No | No | Not typically |
 | Independent verification | `draft --verify` recomputes digests | No | No | No |
 | Runs fully offline | Yes (local model) | Depends on stack | No | No (hosted) |
 | No account / no API key | Yes | Depends | Account required | Account required |
@@ -87,5 +87,5 @@ from a specific paper and be able to prove each sentence, that is draft.
 ## The honest limits
 
 draft is not magic, and the [roadmap](/roadmap/) lists what it does not yet do:
-table and figure values, LaTeX-heavy math, and scanned PDFs are current gaps.
+figures, LaTeX output and a literature search by topic are current gaps.
 See [how grounding works](/grounding/) for the gate in detail.
