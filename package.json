@@ -17,5 +17,8 @@
     "lighthouse": "13.7.0",
     "puppeteer-core": "26.0.0",
     "wrangler": "4.172.0"
+  },
+  "overrides": {
+    "ws": "8.23.4"
   }
 }

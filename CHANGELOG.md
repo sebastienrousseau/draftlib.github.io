@@ -8,6 +8,7 @@
   sources, scanned PDFs, and output in HTML and DOCX. Name what it does not.
 - Correct two false statements: Cursor and Grok are experimental, not used by
   `auto`, and a C2PA manifest is signed only with your own certificate.
+- Take `ws` 8.23.4, which fixes four advisories in a tool used only to deploy.
 - `make test` fails when the pages name an older draft than its latest release.
 
 ## [0.0.4] - 2026-12-29
